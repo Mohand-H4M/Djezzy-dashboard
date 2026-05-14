@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HOME – Djeezy Dashboard</title>
+  <link rel="stylesheet" href="../shared/global.css"/>
+  <link rel="stylesheet" href="home.css"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" defer></script>
+  <script src="../shared/global.js"  defer></script>
+  <script src="home.js"              defer></script>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <div class="badge">dzzy</div>
+    <p>Analytics Platform</p>
+  </div>
+  <nav class="sidebar-nav">
+    <a class="nav-item" data-page="home" href="/home/index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      HOME
+    </a>
+    <a class="nav-item" data-page="network" href="/network/index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      Network Performance
+    </a>
+    <a class="nav-item" data-page="commercial" href="/commercial/index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      Commercial Performance
+    </a>
+    <a class="nav-item" data-page="ml" href="/ml/index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+      POS Inactivity Prediction
+    </a>
+  </nav>
+  <div class="sidebar-footer">
+    Données : <span>Djeezy Algeria</span><br/>
+    Année : <span>2024</span>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+  <div class="topbar">
+    <span class="topbar-title">Djeezy <span>Analytics</span> – HOME</span>
+    <div class="topbar-right">
+      <div class="wilaya-selector">
+        <label for="wilaya-select"> Wilaya :</label>
+        <select id="wilaya-select"></select>
+      </div>
+      <span class="badge-live">Live</span>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="page-header">
+      <h2>Vue d'ensemble <span>Réseau</span></h2>
+      <p>Indicateurs clés de performance — filtrez par wilaya via le sélecteur en haut à droite</p>
+    </div>
+
+    <!-- KPI CARDS -->
+    <div class="kpi-grid kpi-6" id="kpi-row">
+      <div class="spinner">Chargement...</div>
+    </div>
+
+    <!-- CHARTS ROW 1 -->
+    <div class="chart-grid chart-2">
+      <div class="chart-card">
+        <div class="chart-card-title"> Montant d'Activation par Mois</div>
+        <div class="chart-card-subtitle">Agrégé par mois calendrier</div>
+        <div class="chart-wrap">
+          <canvas id="chart-activation"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-card-title"> Trafic Total GB — Évolution</div>
+        <div class="chart-card-subtitle">Total Traffic GB par date</div>
+        <div class="chart-wrap">
+          <canvas id="chart-traffic"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHARTS ROW 2 -->
+    <div class="chart-grid chart-1">
+      <div class="chart-card map-card">
+        <div class="chart-card-title"> Performance Réseau par Wilaya</div>
+        <div class="chart-card-subtitle">Couverture BTS — Algérie</div>
+        <div class="map-placeholder">
+          <div class="map-dots" id="map-dots"></div>
+          <div class="map-center-label">58 Wilayas · Djeezy</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

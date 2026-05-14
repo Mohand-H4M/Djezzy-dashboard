@@ -1,0 +1,124 @@
+wilaya_name,region,risk_level,count_pos,avg_probability
+Adrar,CENTRE,Normal,8,0.0754
+Adrar,CENTRE,Warning,85,0.5305
+Ain Defla,CENTRE,Normal,68,0.0497
+Ain Defla,CENTRE,Warning,180,0.5019
+Ain Temouchent,OUEST,Normal,42,0.0543
+Ain Temouchent,OUEST,Warning,112,0.5126
+Alger,CENTRE,Critical,47,0.6315
+Alger,CENTRE,Normal,298,0.0927
+Alger,CENTRE,Warning,829,0.5652
+Annaba,EST,Normal,42,0.0605
+Annaba,EST,Warning,133,0.4367
+Batna,EST,Critical,19,0.6024
+Batna,EST,Normal,63,0.0545
+Batna,EST,Warning,192,0.459
+Bechar,CENTRE,Critical,1,0.6811
+Bechar,CENTRE,Normal,5,0.1015
+Bechar,CENTRE,Warning,77,0.5291
+Bejaia,EST,Normal,70,0.0656
+Bejaia,EST,Warning,212,0.453
+Beni Abbes,CENTRE,Warning,8,0.5203
+Biskra,EST,Critical,26,0.6328
+Biskra,EST,Normal,34,0.1285
+Biskra,EST,Warning,133,0.4952
+Blida,CENTRE,Normal,101,0.0791
+Blida,CENTRE,Warning,249,0.5082
+Bordj Bou Arreridj,EST,Normal,35,0.073
+Bordj Bou Arreridj,EST,Warning,149,0.4311
+Bouira,CENTRE,Critical,19,0.6211
+Bouira,CENTRE,Normal,62,0.0722
+Bouira,CENTRE,Warning,132,0.5001
+Boumerdes,CENTRE,Normal,55,0.0947
+Boumerdes,CENTRE,Warning,164,0.5033
+Chlef,OUEST,Normal,56,0.0964
+Chlef,OUEST,Warning,207,0.5043
+Constantine,EST,Normal,93,0.0981
+Constantine,EST,Warning,248,0.4094
+Djanet,CENTRE,Normal,1,0.2591
+Djanet,CENTRE,Warning,2,0.5622
+Djelfa,CENTRE,Critical,1,0.6157
+Djelfa,CENTRE,Normal,25,0.0821
+Djelfa,CENTRE,Warning,159,0.4018
+El Bayadh,CENTRE,Normal,22,0.1206
+El Bayadh,CENTRE,Warning,36,0.4413
+El Meghaier,CENTRE,Normal,10,0.106
+El Meghaier,CENTRE,Warning,34,0.4799
+El Meniaa,CENTRE,Normal,5,0.0677
+El Meniaa,CENTRE,Warning,11,0.4805
+El Oued,CENTRE,Normal,19,0.1028
+El Oued,CENTRE,Warning,69,0.5054
+El Tarf,EST,Normal,46,0.0522
+El Tarf,EST,Warning,98,0.3971
+Ghardaia,CENTRE,Normal,17,0.0682
+Ghardaia,CENTRE,Warning,81,0.4442
+Guelma,EST,Normal,36,0.0581
+Guelma,EST,Warning,137,0.4347
+Illizi,CENTRE,Critical,6,0.6285
+Illizi,CENTRE,Normal,4,0.1298
+Illizi,CENTRE,Warning,6,0.4722
+In Salah,CENTRE,Normal,2,0.049
+In Salah,CENTRE,Warning,6,0.4979
+Jijel,EST,Normal,52,0.0747
+Jijel,EST,Warning,150,0.4512
+Khenchela,EST,Normal,18,0.0535
+Khenchela,EST,Warning,76,0.3925
+Laghouat,CENTRE,Critical,2,0.6251
+Laghouat,CENTRE,Normal,13,0.0976
+Laghouat,CENTRE,Warning,109,0.4479
+MSila,EST,Normal,140,0.2013
+MSila,EST,Warning,42,0.3309
+Mascara,OUEST,Critical,18,0.6153
+Mascara,OUEST,Normal,71,0.081
+Mascara,OUEST,Warning,178,0.5514
+Medea,CENTRE,Normal,50,0.0775
+Medea,CENTRE,Warning,165,0.5182
+Mila,EST,Normal,33,0.0807
+Mila,EST,Warning,88,0.4306
+Mostaganem,OUEST,Normal,55,0.067
+Mostaganem,OUEST,Warning,150,0.5183
+Naama,CENTRE,Normal,13,0.0493
+Naama,CENTRE,Warning,58,0.5055
+Oran,OUEST,Normal,105,0.0699
+Oran,OUEST,Warning,348,0.5298
+Ouargla,CENTRE,Normal,12,0.1404
+Ouargla,CENTRE,Warning,79,0.5261
+Ouled Djellal,EST,Critical,2,0.6186
+Ouled Djellal,EST,Normal,4,0.0566
+Ouled Djellal,EST,Warning,26,0.5318
+Oum El Bouaghi,EST,Normal,43,0.1234
+Oum El Bouaghi,EST,Warning,139,0.4428
+Relizane,OUEST,Normal,54,0.0695
+Relizane,OUEST,Warning,159,0.5057
+Saida,OUEST,Normal,11,0.073
+Saida,OUEST,Warning,71,0.5207
+Setif,EST,Critical,18,0.6774
+Setif,EST,Normal,72,0.0694
+Setif,EST,Warning,224,0.4675
+Sidi Bel Abbes,OUEST,Normal,61,0.0716
+Sidi Bel Abbes,OUEST,Warning,176,0.5162
+Skikda,EST,Normal,51,0.0745
+Skikda,EST,Warning,165,0.4269
+Souk Ahras,EST,Normal,36,0.0537
+Souk Ahras,EST,Warning,67,0.4304
+Tamanrasset,CENTRE,Normal,21,0.0606
+Tamanrasset,CENTRE,Warning,39,0.5341
+Tebessa,EST,Normal,20,0.1078
+Tebessa,EST,Warning,76,0.4583
+Tiaret,OUEST,Normal,41,0.063
+Tiaret,OUEST,Warning,169,0.5166
+Timimoun,CENTRE,Normal,1,0.0448
+Timimoun,CENTRE,Warning,16,0.5036
+Tindouf,CENTRE,Normal,2,0.0521
+Tindouf,CENTRE,Warning,29,0.5432
+Tipaza,CENTRE,Normal,39,0.0506
+Tipaza,CENTRE,Warning,143,0.4988
+Tissemsilt,OUEST,Normal,20,0.0758
+Tissemsilt,OUEST,Warning,72,0.5112
+Tizi Ouzou,CENTRE,Normal,115,0.0708
+Tizi Ouzou,CENTRE,Warning,281,0.5127
+Tlemcen,OUEST,Critical,34,0.6472
+Tlemcen,OUEST,Normal,76,0.0858
+Tlemcen,OUEST,Warning,244,0.5033
+Touggourt,CENTRE,Normal,12,0.1082
+Touggourt,CENTRE,Warning,59,0.4965

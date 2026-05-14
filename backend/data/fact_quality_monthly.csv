@@ -1,0 +1,813 @@
+wilaya_name,month,cdr,avg_traffic_per_user
+Adrar,Jan 01,1.308,0.1861
+Adrar,Jan 02,1.279,0.1882
+Adrar,Jan 03,1.343,0.1883
+Adrar,Jan 04,1.323,0.1909
+Adrar,Jan 05,1.385,0.1862
+Adrar,Jan 06,1.374,0.1853
+Adrar,Jan 07,1.263,0.188
+Adrar,Jan 08,1.279,0.1936
+Adrar,Jan 09,1.235,0.1849
+Adrar,Jan 10,1.382,0.1877
+Adrar,Jan 11,1.378,0.1889
+Adrar,Jan 12,1.316,0.1947
+Adrar,Jan 13,1.366,0.1882
+Adrar,Jan 14,1.269,0.1906
+Ain Defla,Jan 01,1.095,0.1951
+Ain Defla,Jan 02,1.214,0.1989
+Ain Defla,Jan 03,1.164,0.1942
+Ain Defla,Jan 04,1.127,0.1943
+Ain Defla,Jan 05,1.094,0.1981
+Ain Defla,Jan 06,1.05,0.2067
+Ain Defla,Jan 07,1.065,0.1947
+Ain Defla,Jan 08,1.135,0.1953
+Ain Defla,Jan 09,1.023,0.1968
+Ain Defla,Jan 10,1.243,0.2068
+Ain Defla,Jan 11,1.007,0.199
+Ain Defla,Jan 12,1.162,0.1962
+Ain Defla,Jan 13,1.164,0.1951
+Ain Defla,Jan 14,1.166,0.1909
+Ain Temouchent,Jan 01,1.055,0.1898
+Ain Temouchent,Jan 02,1.151,0.19
+Ain Temouchent,Jan 03,0.95,0.1941
+Ain Temouchent,Jan 04,1.115,0.193
+Ain Temouchent,Jan 05,0.989,0.1966
+Ain Temouchent,Jan 06,1.104,0.1951
+Ain Temouchent,Jan 07,1.06,0.1929
+Ain Temouchent,Jan 08,0.968,0.1906
+Ain Temouchent,Jan 09,1.058,0.1968
+Ain Temouchent,Jan 10,1.063,0.1877
+Ain Temouchent,Jan 11,1.074,0.1919
+Ain Temouchent,Jan 12,1.146,0.1888
+Ain Temouchent,Jan 13,1.117,0.201
+Ain Temouchent,Jan 14,1.059,0.1932
+Alger,Jan 01,1.189,0.1985
+Alger,Jan 02,1.214,0.1979
+Alger,Jan 03,1.204,0.1979
+Alger,Jan 04,1.214,0.198
+Alger,Jan 05,1.214,0.1997
+Alger,Jan 06,1.238,0.1971
+Alger,Jan 07,1.243,0.1994
+Alger,Jan 08,1.166,0.1994
+Alger,Jan 09,1.243,0.1977
+Alger,Jan 10,1.22,0.2012
+Alger,Jan 11,1.237,0.1998
+Alger,Jan 12,1.219,0.1989
+Alger,Jan 13,1.21,0.1987
+Alger,Jan 14,1.179,0.1996
+Annaba,Jan 01,1.212,0.1987
+Annaba,Jan 02,1.176,0.1949
+Annaba,Jan 03,1.214,0.1916
+Annaba,Jan 04,1.189,0.1965
+Annaba,Jan 05,1.114,0.1973
+Annaba,Jan 06,1.197,0.1913
+Annaba,Jan 07,1.124,0.1939
+Annaba,Jan 08,1.22,0.1964
+Annaba,Jan 09,1.267,0.1981
+Annaba,Jan 10,1.109,0.1967
+Annaba,Jan 11,1.167,0.1946
+Annaba,Jan 12,1.149,0.1963
+Annaba,Jan 13,1.163,0.199
+Annaba,Jan 14,1.218,0.1927
+Batna,Jan 01,1.144,0.1948
+Batna,Jan 02,1.195,0.1945
+Batna,Jan 03,1.13,0.19
+Batna,Jan 04,1.121,0.1938
+Batna,Jan 05,1.129,0.1914
+Batna,Jan 06,1.171,0.1963
+Batna,Jan 07,1.159,0.1914
+Batna,Jan 08,1.138,0.1926
+Batna,Jan 09,1.131,0.1901
+Batna,Jan 10,1.161,0.1869
+Batna,Jan 11,1.106,0.1934
+Batna,Jan 12,1.113,0.1891
+Batna,Jan 13,1.125,0.1917
+Batna,Jan 14,1.077,0.1928
+Bechar,Jan 01,0.903,0.2007
+Bechar,Jan 02,1.014,0.2085
+Bechar,Jan 03,1.009,0.1963
+Bechar,Jan 04,1.196,0.2017
+Bechar,Jan 05,1.054,0.1982
+Bechar,Jan 06,1.129,0.202
+Bechar,Jan 07,1.131,0.1995
+Bechar,Jan 08,1.019,0.1961
+Bechar,Jan 09,1.062,0.1959
+Bechar,Jan 10,1.081,0.205
+Bechar,Jan 11,1.056,0.201
+Bechar,Jan 12,0.99,0.2045
+Bechar,Jan 13,0.969,0.2031
+Bechar,Jan 14,0.954,0.1959
+Bejaia,Jan 01,1.152,0.201
+Bejaia,Jan 02,1.165,0.1987
+Bejaia,Jan 03,1.229,0.1993
+Bejaia,Jan 04,1.122,0.1987
+Bejaia,Jan 05,1.219,0.1989
+Bejaia,Jan 06,1.195,0.2024
+Bejaia,Jan 07,1.169,0.1985
+Bejaia,Jan 08,1.205,0.1986
+Bejaia,Jan 09,1.178,0.2004
+Bejaia,Jan 10,1.142,0.2038
+Bejaia,Jan 11,1.125,0.2006
+Bejaia,Jan 12,1.217,0.2
+Bejaia,Jan 13,1.159,0.2027
+Bejaia,Jan 14,1.118,0.2019
+Beni Abbes,Jan 01,1.187,0.1948
+Beni Abbes,Jan 02,1.134,0.1865
+Beni Abbes,Jan 03,1.159,0.188
+Beni Abbes,Jan 04,1.218,0.1909
+Beni Abbes,Jan 05,1.228,0.1772
+Beni Abbes,Jan 06,1.173,0.1884
+Beni Abbes,Jan 07,1.319,0.1938
+Beni Abbes,Jan 08,1.159,0.1837
+Beni Abbes,Jan 09,1.268,0.1876
+Beni Abbes,Jan 10,1.074,0.1835
+Beni Abbes,Jan 11,1.146,0.1857
+Beni Abbes,Jan 12,1.093,0.1882
+Beni Abbes,Jan 13,1.125,0.1862
+Beni Abbes,Jan 14,1.217,0.1879
+Biskra,Jan 01,1.244,0.2
+Biskra,Jan 02,1.212,0.1983
+Biskra,Jan 03,1.28,0.1917
+Biskra,Jan 04,1.155,0.1985
+Biskra,Jan 05,1.133,0.1944
+Biskra,Jan 06,1.205,0.1961
+Biskra,Jan 07,1.181,0.2011
+Biskra,Jan 08,1.209,0.2027
+Biskra,Jan 09,1.178,0.1938
+Biskra,Jan 10,1.167,0.1945
+Biskra,Jan 11,1.174,0.1941
+Biskra,Jan 12,1.174,0.1968
+Biskra,Jan 13,1.267,0.1993
+Biskra,Jan 14,1.289,0.1946
+Blida,Jan 01,1.198,0.1943
+Blida,Jan 02,1.148,0.1965
+Blida,Jan 03,1.189,0.1888
+Blida,Jan 04,1.22,0.1966
+Blida,Jan 05,1.199,0.1925
+Blida,Jan 06,1.233,0.1988
+Blida,Jan 07,1.194,0.1948
+Blida,Jan 08,1.144,0.1974
+Blida,Jan 09,1.124,0.1946
+Blida,Jan 10,1.206,0.1981
+Blida,Jan 11,1.181,0.2
+Blida,Jan 12,1.16,0.194
+Blida,Jan 13,1.166,0.1953
+Blida,Jan 14,1.216,0.1946
+Bordj Badji Mokhtar,Jan 01,1.077,0.1856
+Bordj Badji Mokhtar,Jan 02,0.981,0.1862
+Bordj Badji Mokhtar,Jan 03,1.055,0.1956
+Bordj Badji Mokhtar,Jan 04,1.031,0.1827
+Bordj Badji Mokhtar,Jan 05,0.973,0.1866
+Bordj Badji Mokhtar,Jan 06,1.163,0.19
+Bordj Badji Mokhtar,Jan 07,1.014,0.1921
+Bordj Badji Mokhtar,Jan 08,1.027,0.1849
+Bordj Badji Mokhtar,Jan 09,1.164,0.1925
+Bordj Badji Mokhtar,Jan 10,1.055,0.1857
+Bordj Badji Mokhtar,Jan 11,0.995,0.1942
+Bordj Badji Mokhtar,Jan 12,0.925,0.1849
+Bordj Badji Mokhtar,Jan 13,1.033,0.1898
+Bordj Badji Mokhtar,Jan 14,0.949,0.1876
+Bordj Bou Arreridj,Jan 01,0.953,0.1933
+Bordj Bou Arreridj,Jan 02,1.122,0.1907
+Bordj Bou Arreridj,Jan 03,1.114,0.1973
+Bordj Bou Arreridj,Jan 04,1.06,0.1905
+Bordj Bou Arreridj,Jan 05,1.022,0.1912
+Bordj Bou Arreridj,Jan 06,0.955,0.1911
+Bordj Bou Arreridj,Jan 07,1.052,0.1926
+Bordj Bou Arreridj,Jan 08,1.17,0.1901
+Bordj Bou Arreridj,Jan 09,1.05,0.1938
+Bordj Bou Arreridj,Jan 10,1.122,0.1896
+Bordj Bou Arreridj,Jan 11,1.148,0.1924
+Bordj Bou Arreridj,Jan 12,1.097,0.1946
+Bordj Bou Arreridj,Jan 13,1.034,0.1919
+Bordj Bou Arreridj,Jan 14,1.03,0.1892
+Bouira,Jan 01,1.037,0.1934
+Bouira,Jan 02,0.908,0.1994
+Bouira,Jan 03,1.133,0.1921
+Bouira,Jan 04,1.043,0.1979
+Bouira,Jan 05,0.97,0.1923
+Bouira,Jan 06,0.964,0.1868
+Bouira,Jan 07,1.043,0.1889
+Bouira,Jan 08,1.046,0.1883
+Bouira,Jan 09,1.095,0.1923
+Bouira,Jan 10,1.01,0.1974
+Bouira,Jan 11,1.063,0.1942
+Bouira,Jan 12,1.052,0.1843
+Bouira,Jan 13,0.976,0.196
+Bouira,Jan 14,0.953,0.1909
+Boumerdes,Jan 01,1.196,0.1999
+Boumerdes,Jan 02,1.216,0.2004
+Boumerdes,Jan 03,1.187,0.1988
+Boumerdes,Jan 04,1.202,0.2008
+Boumerdes,Jan 05,1.222,0.2017
+Boumerdes,Jan 06,1.193,0.1967
+Boumerdes,Jan 07,1.137,0.2003
+Boumerdes,Jan 08,1.166,0.1994
+Boumerdes,Jan 09,1.147,0.1998
+Boumerdes,Jan 10,1.261,0.1988
+Boumerdes,Jan 11,1.136,0.1968
+Boumerdes,Jan 12,1.308,0.2002
+Boumerdes,Jan 13,1.168,0.2021
+Boumerdes,Jan 14,1.196,0.1986
+Chlef,Jan 01,1.133,0.1926
+Chlef,Jan 02,1.074,0.1831
+Chlef,Jan 03,1.153,0.1856
+Chlef,Jan 04,1.127,0.1906
+Chlef,Jan 05,1.149,0.1905
+Chlef,Jan 06,1.062,0.1853
+Chlef,Jan 07,1.072,0.1937
+Chlef,Jan 08,1.099,0.1875
+Chlef,Jan 09,0.991,0.1895
+Chlef,Jan 10,1.122,0.1883
+Chlef,Jan 11,0.938,0.1941
+Chlef,Jan 12,1.006,0.1888
+Chlef,Jan 13,1.207,0.1827
+Chlef,Jan 14,1.183,0.1971
+Constantine,Jan 01,1.185,0.1951
+Constantine,Jan 02,1.224,0.1957
+Constantine,Jan 03,1.189,0.196
+Constantine,Jan 04,1.238,0.1962
+Constantine,Jan 05,1.242,0.1949
+Constantine,Jan 06,1.176,0.1944
+Constantine,Jan 07,1.209,0.1956
+Constantine,Jan 08,1.216,0.1952
+Constantine,Jan 09,1.224,0.1971
+Constantine,Jan 10,1.286,0.1976
+Constantine,Jan 11,1.198,0.1948
+Constantine,Jan 12,1.203,0.195
+Constantine,Jan 13,1.209,0.1954
+Constantine,Jan 14,1.202,0.1979
+Djanet,Jan 01,1.101,0.1939
+Djanet,Jan 02,1.052,0.1984
+Djanet,Jan 03,0.979,0.2007
+Djanet,Jan 04,1.171,0.1944
+Djanet,Jan 05,1.082,0.1996
+Djanet,Jan 06,1.11,0.1967
+Djanet,Jan 07,1.054,0.1961
+Djanet,Jan 08,1.055,0.2002
+Djanet,Jan 09,1.11,0.199
+Djanet,Jan 10,1.046,0.197
+Djanet,Jan 11,1.177,0.1949
+Djanet,Jan 12,0.985,0.1933
+Djanet,Jan 13,1.137,0.1977
+Djanet,Jan 14,1.038,0.1975
+Djelfa,Jan 01,1.158,0.1902
+Djelfa,Jan 02,1.149,0.1895
+Djelfa,Jan 03,1.156,0.1905
+Djelfa,Jan 04,1.144,0.1928
+Djelfa,Jan 05,1.195,0.1882
+Djelfa,Jan 06,1.17,0.19
+Djelfa,Jan 07,1.185,0.1911
+Djelfa,Jan 08,1.134,0.1877
+Djelfa,Jan 09,1.155,0.188
+Djelfa,Jan 10,1.091,0.1898
+Djelfa,Jan 11,1.144,0.1924
+Djelfa,Jan 12,1.157,0.189
+Djelfa,Jan 13,1.239,0.1903
+Djelfa,Jan 14,1.139,0.1877
+El Bayadh,Jan 01,1.077,0.1953
+El Bayadh,Jan 02,1.025,0.1908
+El Bayadh,Jan 03,1.192,0.1877
+El Bayadh,Jan 04,1.076,0.1926
+El Bayadh,Jan 05,0.96,0.1903
+El Bayadh,Jan 06,0.979,0.1943
+El Bayadh,Jan 07,1.148,0.1899
+El Bayadh,Jan 08,0.989,0.1913
+El Bayadh,Jan 09,1.013,0.1883
+El Bayadh,Jan 10,1.198,0.188
+El Bayadh,Jan 11,1.088,0.2014
+El Bayadh,Jan 12,1.094,0.1876
+El Bayadh,Jan 13,1.125,0.1913
+El Bayadh,Jan 14,1.054,0.1864
+El Meghaier,Jan 01,1.167,0.1833
+El Meghaier,Jan 02,1.109,0.1849
+El Meghaier,Jan 03,1.137,0.1816
+El Meghaier,Jan 04,1.153,0.1828
+El Meghaier,Jan 05,1.301,0.1835
+El Meghaier,Jan 06,1.193,0.183
+El Meghaier,Jan 07,1.242,0.1766
+El Meghaier,Jan 08,1.135,0.1827
+El Meghaier,Jan 09,1.118,0.1833
+El Meghaier,Jan 10,1.288,0.1826
+El Meghaier,Jan 11,1.082,0.1775
+El Meghaier,Jan 12,1.043,0.1813
+El Meghaier,Jan 13,1.089,0.1845
+El Meghaier,Jan 14,1.19,0.1875
+El Meniaa,Jan 01,1.029,0.1996
+El Meniaa,Jan 02,1.072,0.2031
+El Meniaa,Jan 03,1.051,0.2089
+El Meniaa,Jan 04,1.098,0.2007
+El Meniaa,Jan 05,1.196,0.2011
+El Meniaa,Jan 06,1.101,0.1996
+El Meniaa,Jan 07,1.094,0.2009
+El Meniaa,Jan 08,1.186,0.1976
+El Meniaa,Jan 09,1.122,0.2039
+El Meniaa,Jan 10,0.978,0.2013
+El Meniaa,Jan 11,1.163,0.2026
+El Meniaa,Jan 12,1.196,0.203
+El Meniaa,Jan 13,1.078,0.1991
+El Meniaa,Jan 14,1.054,0.2032
+El Oued,Jan 01,1.14,0.1952
+El Oued,Jan 02,1.182,0.2016
+El Oued,Jan 03,1.224,0.2
+El Oued,Jan 04,1.158,0.1961
+El Oued,Jan 05,1.213,0.2014
+El Oued,Jan 06,1.157,0.196
+El Oued,Jan 07,1.23,0.1979
+El Oued,Jan 08,1.211,0.2027
+El Oued,Jan 09,1.247,0.1971
+El Oued,Jan 10,1.039,0.2009
+El Oued,Jan 11,1.159,0.2026
+El Oued,Jan 12,1.226,0.1989
+El Oued,Jan 13,1.164,0.199
+El Oued,Jan 14,1.277,0.196
+El Tarf,Jan 01,1.035,0.2064
+El Tarf,Jan 02,1.089,0.2047
+El Tarf,Jan 03,1.003,0.2028
+El Tarf,Jan 04,1.134,0.1935
+El Tarf,Jan 05,1.014,0.1977
+El Tarf,Jan 06,1.108,0.2072
+El Tarf,Jan 07,1.042,0.2073
+El Tarf,Jan 08,1.122,0.2017
+El Tarf,Jan 09,1.15,0.1984
+El Tarf,Jan 10,1.212,0.1995
+El Tarf,Jan 11,1.194,0.1975
+El Tarf,Jan 12,1.137,0.2004
+El Tarf,Jan 13,1.095,0.2039
+El Tarf,Jan 14,1.164,0.1926
+Ghardaia,Jan 01,1.043,0.1952
+Ghardaia,Jan 02,1.039,0.1933
+Ghardaia,Jan 03,0.99,0.1967
+Ghardaia,Jan 04,1.144,0.1912
+Ghardaia,Jan 05,0.959,0.1927
+Ghardaia,Jan 06,1.145,0.1934
+Ghardaia,Jan 07,1.069,0.1902
+Ghardaia,Jan 08,1.146,0.1895
+Ghardaia,Jan 09,1.039,0.1889
+Ghardaia,Jan 10,1.104,0.1903
+Ghardaia,Jan 11,1.05,0.1879
+Ghardaia,Jan 12,1.0,0.1952
+Ghardaia,Jan 13,1.12,0.2009
+Ghardaia,Jan 14,1.066,0.1937
+Guelma,Jan 01,1.112,0.203
+Guelma,Jan 02,1.073,0.2142
+Guelma,Jan 03,1.098,0.1984
+Guelma,Jan 04,1.102,0.202
+Guelma,Jan 05,1.045,0.2011
+Guelma,Jan 06,1.053,0.2045
+Guelma,Jan 07,1.091,0.2074
+Guelma,Jan 08,1.1,0.201
+Guelma,Jan 09,1.049,0.1968
+Guelma,Jan 10,1.175,0.2059
+Guelma,Jan 11,1.059,0.2004
+Guelma,Jan 12,1.02,0.1983
+Guelma,Jan 13,1.194,0.1982
+Guelma,Jan 14,1.005,0.21
+Illizi,Jan 01,1.216,0.1942
+Illizi,Jan 02,1.192,0.1943
+Illizi,Jan 03,1.217,0.1896
+Illizi,Jan 04,1.236,0.1936
+Illizi,Jan 05,1.295,0.1911
+Illizi,Jan 06,1.346,0.185
+Illizi,Jan 07,1.208,0.1948
+Illizi,Jan 08,1.168,0.2013
+Illizi,Jan 09,1.328,0.1941
+Illizi,Jan 10,1.282,0.1935
+Illizi,Jan 11,1.248,0.1985
+Illizi,Jan 12,1.23,0.1911
+Illizi,Jan 13,1.323,0.1951
+Illizi,Jan 14,1.352,0.1889
+In Guezzam,Jan 01,1.172,0.1955
+In Guezzam,Jan 02,1.129,0.201
+In Guezzam,Jan 03,1.368,0.1954
+In Guezzam,Jan 04,1.161,0.1932
+In Guezzam,Jan 05,1.076,0.1929
+In Guezzam,Jan 06,1.099,0.1934
+In Guezzam,Jan 07,1.261,0.1904
+In Guezzam,Jan 08,1.179,0.1989
+In Guezzam,Jan 09,1.125,0.1881
+In Guezzam,Jan 10,1.058,0.2003
+In Guezzam,Jan 11,1.071,0.1854
+In Guezzam,Jan 12,1.192,0.195
+In Guezzam,Jan 13,1.141,0.1925
+In Guezzam,Jan 14,1.237,0.1986
+In Salah,Jan 01,1.181,0.1996
+In Salah,Jan 02,1.195,0.2071
+In Salah,Jan 03,1.102,0.2039
+In Salah,Jan 04,1.24,0.1965
+In Salah,Jan 05,1.188,0.201
+In Salah,Jan 06,1.223,0.2024
+In Salah,Jan 07,1.142,0.2047
+In Salah,Jan 08,1.208,0.1944
+In Salah,Jan 09,1.256,0.1995
+In Salah,Jan 10,1.065,0.2038
+In Salah,Jan 11,1.184,0.2012
+In Salah,Jan 12,1.195,0.2036
+In Salah,Jan 13,1.123,0.1948
+In Salah,Jan 14,1.165,0.2053
+Jijel,Jan 01,1.429,0.2073
+Jijel,Jan 02,1.092,0.2089
+Jijel,Jan 03,1.019,0.197
+Jijel,Jan 04,1.044,0.2016
+Jijel,Jan 05,1.034,0.1999
+Jijel,Jan 06,0.925,0.2041
+Jijel,Jan 07,1.062,0.2024
+Jijel,Jan 08,0.999,0.1982
+Jijel,Jan 09,1.214,0.206
+Jijel,Jan 10,1.13,0.1978
+Jijel,Jan 11,1.179,0.2075
+Jijel,Jan 12,1.124,0.1997
+Jijel,Jan 13,1.03,0.2012
+Jijel,Jan 14,1.141,0.1978
+Khenchela,Jan 01,1.317,0.2028
+Khenchela,Jan 02,1.068,0.1992
+Khenchela,Jan 03,1.058,0.2062
+Khenchela,Jan 04,1.143,0.1986
+Khenchela,Jan 05,1.146,0.2003
+Khenchela,Jan 06,1.087,0.2024
+Khenchela,Jan 07,1.169,0.1974
+Khenchela,Jan 08,0.991,0.2028
+Khenchela,Jan 09,1.137,0.2013
+Khenchela,Jan 10,1.101,0.2024
+Khenchela,Jan 11,1.06,0.2073
+Khenchela,Jan 12,1.22,0.2029
+Khenchela,Jan 13,1.106,0.2063
+Khenchela,Jan 14,1.096,0.2061
+Laghouat,Jan 01,0.991,0.1845
+Laghouat,Jan 02,1.044,0.1905
+Laghouat,Jan 03,1.112,0.1844
+Laghouat,Jan 04,1.284,0.1985
+Laghouat,Jan 05,1.213,0.1787
+Laghouat,Jan 06,1.209,0.1936
+Laghouat,Jan 07,1.002,0.1797
+Laghouat,Jan 08,1.256,0.1939
+Laghouat,Jan 09,0.981,0.1881
+Laghouat,Jan 10,1.135,0.1945
+Laghouat,Jan 11,1.117,0.1802
+Laghouat,Jan 12,1.157,0.1883
+Laghouat,Jan 13,1.183,0.1834
+Laghouat,Jan 14,1.056,0.1789
+MSila,Jan 01,1.207,0.1993
+MSila,Jan 02,1.211,0.2016
+MSila,Jan 03,1.143,0.1977
+MSila,Jan 04,1.099,0.2034
+MSila,Jan 05,1.246,0.2068
+MSila,Jan 06,1.122,0.2029
+MSila,Jan 07,1.179,0.2032
+MSila,Jan 08,1.19,0.2019
+MSila,Jan 09,1.165,0.1988
+MSila,Jan 10,1.245,0.1952
+MSila,Jan 11,1.213,0.2028
+MSila,Jan 12,1.137,0.2015
+MSila,Jan 13,1.136,0.2015
+MSila,Jan 14,1.187,0.2022
+Mascara,Jan 01,1.252,0.1985
+Mascara,Jan 02,1.177,0.1976
+Mascara,Jan 03,0.965,0.1958
+Mascara,Jan 04,1.269,0.1945
+Mascara,Jan 05,1.095,0.1938
+Mascara,Jan 06,1.192,0.1951
+Mascara,Jan 07,1.169,0.191
+Mascara,Jan 08,1.134,0.1968
+Mascara,Jan 09,1.105,0.1989
+Mascara,Jan 10,1.146,0.1926
+Mascara,Jan 11,1.034,0.1914
+Mascara,Jan 12,1.125,0.1948
+Mascara,Jan 13,1.093,0.1956
+Mascara,Jan 14,1.161,0.1996
+Medea,Jan 01,1.186,0.1978
+Medea,Jan 02,1.172,0.1995
+Medea,Jan 03,1.235,0.2006
+Medea,Jan 04,1.221,0.1984
+Medea,Jan 05,1.24,0.201
+Medea,Jan 06,1.194,0.1989
+Medea,Jan 07,1.229,0.1973
+Medea,Jan 08,1.184,0.1989
+Medea,Jan 09,1.205,0.1967
+Medea,Jan 10,1.246,0.1953
+Medea,Jan 11,1.146,0.1963
+Medea,Jan 12,1.132,0.1972
+Medea,Jan 13,1.183,0.1956
+Medea,Jan 14,1.163,0.1984
+Mila,Jan 01,1.204,0.2017
+Mila,Jan 02,1.212,0.2006
+Mila,Jan 03,0.995,0.2038
+Mila,Jan 04,1.095,0.2016
+Mila,Jan 05,1.1,0.2027
+Mila,Jan 06,1.091,0.2004
+Mila,Jan 07,1.147,0.2
+Mila,Jan 08,1.098,0.2049
+Mila,Jan 09,1.224,0.1996
+Mila,Jan 10,1.137,0.2025
+Mila,Jan 11,1.12,0.214
+Mila,Jan 12,1.101,0.2009
+Mila,Jan 13,1.254,0.2081
+Mila,Jan 14,1.167,0.2048
+Mostaganem,Jan 01,1.114,0.2041
+Mostaganem,Jan 02,0.982,0.2043
+Mostaganem,Jan 03,1.14,0.1992
+Mostaganem,Jan 04,1.033,0.2073
+Mostaganem,Jan 05,1.21,0.2038
+Mostaganem,Jan 06,1.093,0.2054
+Mostaganem,Jan 07,1.134,0.2056
+Mostaganem,Jan 08,1.111,0.2044
+Mostaganem,Jan 09,1.117,0.21
+Mostaganem,Jan 10,1.149,0.1997
+Mostaganem,Jan 11,1.19,0.2015
+Mostaganem,Jan 12,1.165,0.1978
+Mostaganem,Jan 13,1.24,0.2042
+Mostaganem,Jan 14,1.065,0.1957
+Naama,Jan 01,1.103,0.1956
+Naama,Jan 02,1.013,0.1913
+Naama,Jan 03,1.082,0.2006
+Naama,Jan 04,0.983,0.1914
+Naama,Jan 05,1.095,0.1978
+Naama,Jan 06,1.065,0.1964
+Naama,Jan 07,1.212,0.2005
+Naama,Jan 08,1.196,0.1941
+Naama,Jan 09,1.099,0.1968
+Naama,Jan 10,1.063,0.1953
+Naama,Jan 11,1.264,0.1993
+Naama,Jan 12,1.094,0.1976
+Naama,Jan 13,1.08,0.198
+Naama,Jan 14,1.055,0.1933
+Oran,Jan 01,1.177,0.1948
+Oran,Jan 02,1.181,0.1937
+Oran,Jan 03,1.202,0.1925
+Oran,Jan 04,1.143,0.1955
+Oran,Jan 05,1.13,0.1969
+Oran,Jan 06,1.179,0.1968
+Oran,Jan 07,1.099,0.1948
+Oran,Jan 08,1.117,0.1938
+Oran,Jan 09,1.17,0.1954
+Oran,Jan 10,1.144,0.1956
+Oran,Jan 11,1.162,0.1942
+Oran,Jan 12,1.189,0.1937
+Oran,Jan 13,1.178,0.1939
+Oran,Jan 14,1.113,0.195
+Ouargla,Jan 01,1.117,0.2021
+Ouargla,Jan 02,1.069,0.1953
+Ouargla,Jan 03,1.023,0.1989
+Ouargla,Jan 04,1.117,0.2001
+Ouargla,Jan 05,0.982,0.2024
+Ouargla,Jan 06,1.156,0.2064
+Ouargla,Jan 07,1.053,0.1965
+Ouargla,Jan 08,1.081,0.2015
+Ouargla,Jan 09,1.119,0.202
+Ouargla,Jan 10,1.046,0.2031
+Ouargla,Jan 11,1.068,0.2013
+Ouargla,Jan 12,1.168,0.2027
+Ouargla,Jan 13,1.028,0.203
+Ouargla,Jan 14,1.101,0.1995
+Ouled Djellal,Jan 01,1.086,0.1962
+Ouled Djellal,Jan 02,1.111,0.1933
+Ouled Djellal,Jan 03,1.214,0.189
+Ouled Djellal,Jan 04,1.116,0.1913
+Ouled Djellal,Jan 05,1.121,0.191
+Ouled Djellal,Jan 06,1.082,0.1952
+Ouled Djellal,Jan 07,1.131,0.1973
+Ouled Djellal,Jan 08,0.966,0.1915
+Ouled Djellal,Jan 09,1.088,0.1932
+Ouled Djellal,Jan 10,1.119,0.1931
+Ouled Djellal,Jan 11,1.152,0.1888
+Ouled Djellal,Jan 12,0.908,0.1913
+Ouled Djellal,Jan 13,1.124,0.1952
+Ouled Djellal,Jan 14,1.063,0.1927
+Oum El Bouaghi,Jan 01,1.2,0.2006
+Oum El Bouaghi,Jan 02,1.313,0.2061
+Oum El Bouaghi,Jan 03,1.252,0.1958
+Oum El Bouaghi,Jan 04,1.147,0.2082
+Oum El Bouaghi,Jan 05,1.225,0.2039
+Oum El Bouaghi,Jan 06,1.144,0.2071
+Oum El Bouaghi,Jan 07,1.312,0.2014
+Oum El Bouaghi,Jan 08,1.136,0.2013
+Oum El Bouaghi,Jan 09,1.203,0.203
+Oum El Bouaghi,Jan 10,1.267,0.204
+Oum El Bouaghi,Jan 11,1.189,0.2091
+Oum El Bouaghi,Jan 12,1.122,0.2088
+Oum El Bouaghi,Jan 13,1.271,0.2022
+Oum El Bouaghi,Jan 14,1.251,0.2042
+Relizane,Jan 01,1.085,0.2005
+Relizane,Jan 02,1.057,0.2048
+Relizane,Jan 03,1.093,0.2001
+Relizane,Jan 04,0.998,0.2101
+Relizane,Jan 05,1.052,0.1995
+Relizane,Jan 06,1.198,0.1975
+Relizane,Jan 07,0.919,0.2023
+Relizane,Jan 08,0.97,0.1958
+Relizane,Jan 09,1.016,0.1997
+Relizane,Jan 10,1.151,0.1987
+Relizane,Jan 11,1.158,0.2038
+Relizane,Jan 12,1.096,0.1923
+Relizane,Jan 13,1.131,0.2034
+Relizane,Jan 14,1.109,0.1996
+Saida,Jan 01,1.021,0.2106
+Saida,Jan 02,1.103,0.2029
+Saida,Jan 03,1.142,0.2019
+Saida,Jan 04,1.231,0.2011
+Saida,Jan 05,0.993,0.2057
+Saida,Jan 06,1.063,0.2017
+Saida,Jan 07,1.001,0.2063
+Saida,Jan 08,1.009,0.2018
+Saida,Jan 09,1.102,0.2083
+Saida,Jan 10,1.006,0.2114
+Saida,Jan 11,1.066,0.2071
+Saida,Jan 12,1.179,0.1967
+Saida,Jan 13,0.997,0.2065
+Saida,Jan 14,1.167,0.2036
+Setif,Jan 01,1.196,0.1953
+Setif,Jan 02,1.195,0.1986
+Setif,Jan 03,1.163,0.1972
+Setif,Jan 04,1.173,0.1966
+Setif,Jan 05,1.2,0.1952
+Setif,Jan 06,1.224,0.1978
+Setif,Jan 07,1.205,0.198
+Setif,Jan 08,1.173,0.1981
+Setif,Jan 09,1.151,0.1963
+Setif,Jan 10,1.129,0.197
+Setif,Jan 11,1.187,0.1964
+Setif,Jan 12,1.207,0.1957
+Setif,Jan 13,1.204,0.1954
+Setif,Jan 14,1.207,0.1959
+Sidi Bel Abbes,Jan 01,1.168,0.2002
+Sidi Bel Abbes,Jan 02,1.135,0.2049
+Sidi Bel Abbes,Jan 03,1.063,0.2013
+Sidi Bel Abbes,Jan 04,1.136,0.1968
+Sidi Bel Abbes,Jan 05,1.166,0.1968
+Sidi Bel Abbes,Jan 06,1.101,0.196
+Sidi Bel Abbes,Jan 07,1.07,0.2094
+Sidi Bel Abbes,Jan 08,1.121,0.2007
+Sidi Bel Abbes,Jan 09,1.118,0.1996
+Sidi Bel Abbes,Jan 10,1.151,0.1933
+Sidi Bel Abbes,Jan 11,1.185,0.1975
+Sidi Bel Abbes,Jan 12,1.224,0.1971
+Sidi Bel Abbes,Jan 13,1.097,0.2006
+Sidi Bel Abbes,Jan 14,1.085,0.2009
+Skikda,Jan 01,1.08,0.2113
+Skikda,Jan 02,0.987,0.2018
+Skikda,Jan 03,1.089,0.2135
+Skikda,Jan 04,0.974,0.2126
+Skikda,Jan 05,1.096,0.2176
+Skikda,Jan 06,1.221,0.2081
+Skikda,Jan 07,1.166,0.2073
+Skikda,Jan 08,1.26,0.2083
+Skikda,Jan 09,1.151,0.2111
+Skikda,Jan 10,0.977,0.2057
+Skikda,Jan 11,1.055,0.2159
+Skikda,Jan 12,1.085,0.2096
+Skikda,Jan 13,1.033,0.2098
+Skikda,Jan 14,1.029,0.2115
+Souk Ahras,Jan 01,1.131,0.1964
+Souk Ahras,Jan 02,1.054,0.2013
+Souk Ahras,Jan 03,1.016,0.2139
+Souk Ahras,Jan 04,0.968,0.2022
+Souk Ahras,Jan 05,1.006,0.2056
+Souk Ahras,Jan 06,1.087,0.2055
+Souk Ahras,Jan 07,1.004,0.2066
+Souk Ahras,Jan 08,1.004,0.2004
+Souk Ahras,Jan 09,1.061,0.2063
+Souk Ahras,Jan 10,1.073,0.2065
+Souk Ahras,Jan 11,1.119,0.2034
+Souk Ahras,Jan 12,0.969,0.2059
+Souk Ahras,Jan 13,1.072,0.2053
+Souk Ahras,Jan 14,1.067,0.2149
+Tamanrasset,Jan 01,1.141,0.2019
+Tamanrasset,Jan 02,1.094,0.2055
+Tamanrasset,Jan 03,1.03,0.2029
+Tamanrasset,Jan 04,1.154,0.202
+Tamanrasset,Jan 05,1.173,0.2069
+Tamanrasset,Jan 06,1.205,0.2038
+Tamanrasset,Jan 07,1.211,0.2002
+Tamanrasset,Jan 08,1.087,0.2092
+Tamanrasset,Jan 09,1.156,0.2049
+Tamanrasset,Jan 10,1.208,0.2038
+Tamanrasset,Jan 11,1.185,0.2036
+Tamanrasset,Jan 12,1.101,0.2033
+Tamanrasset,Jan 13,1.111,0.2046
+Tamanrasset,Jan 14,1.186,0.1986
+Tebessa,Jan 01,1.191,0.1892
+Tebessa,Jan 02,1.137,0.1974
+Tebessa,Jan 03,1.249,0.1901
+Tebessa,Jan 04,1.154,0.1847
+Tebessa,Jan 05,1.131,0.1898
+Tebessa,Jan 06,1.153,0.1947
+Tebessa,Jan 07,1.157,0.1876
+Tebessa,Jan 08,1.241,0.1904
+Tebessa,Jan 09,1.316,0.1966
+Tebessa,Jan 10,1.264,0.1904
+Tebessa,Jan 11,1.125,0.1865
+Tebessa,Jan 12,1.217,0.1967
+Tebessa,Jan 13,1.215,0.1932
+Tebessa,Jan 14,1.15,0.1921
+Tiaret,Jan 01,1.079,0.2021
+Tiaret,Jan 02,1.009,0.199
+Tiaret,Jan 03,0.809,0.204
+Tiaret,Jan 04,0.972,0.2013
+Tiaret,Jan 05,1.005,0.2034
+Tiaret,Jan 06,1.071,0.2053
+Tiaret,Jan 07,0.914,0.207
+Tiaret,Jan 08,0.959,0.2075
+Tiaret,Jan 09,0.971,0.1992
+Tiaret,Jan 10,0.877,0.2015
+Tiaret,Jan 11,1.079,0.1968
+Tiaret,Jan 12,1.074,0.2008
+Tiaret,Jan 13,1.114,0.2069
+Tiaret,Jan 14,1.075,0.2051
+Timimoun,Jan 01,1.12,0.1883
+Timimoun,Jan 02,1.184,0.1967
+Timimoun,Jan 03,1.208,0.1854
+Timimoun,Jan 04,1.203,0.1989
+Timimoun,Jan 05,1.207,0.1953
+Timimoun,Jan 06,1.255,0.1849
+Timimoun,Jan 07,1.208,0.1926
+Timimoun,Jan 08,1.113,0.193
+Timimoun,Jan 09,1.19,0.192
+Timimoun,Jan 10,1.126,0.1962
+Timimoun,Jan 11,1.256,0.1969
+Timimoun,Jan 12,1.062,0.1881
+Timimoun,Jan 13,1.233,0.1921
+Timimoun,Jan 14,1.291,0.1947
+Tindouf,Jan 01,1.138,0.2028
+Tindouf,Jan 02,1.16,0.2111
+Tindouf,Jan 03,1.1,0.2015
+Tindouf,Jan 04,1.013,0.2031
+Tindouf,Jan 05,1.081,0.2038
+Tindouf,Jan 06,1.184,0.1998
+Tindouf,Jan 07,1.089,0.2023
+Tindouf,Jan 08,1.117,0.2065
+Tindouf,Jan 09,1.05,0.2062
+Tindouf,Jan 10,1.11,0.2019
+Tindouf,Jan 11,1.069,0.2126
+Tindouf,Jan 12,1.15,0.2024
+Tindouf,Jan 13,1.047,0.1997
+Tindouf,Jan 14,1.117,0.21
+Tipaza,Jan 01,1.085,0.194
+Tipaza,Jan 02,1.015,0.2001
+Tipaza,Jan 03,1.019,0.2
+Tipaza,Jan 04,1.124,0.2046
+Tipaza,Jan 05,1.07,0.2023
+Tipaza,Jan 06,1.092,0.2
+Tipaza,Jan 07,1.007,0.2004
+Tipaza,Jan 08,1.015,0.201
+Tipaza,Jan 09,1.057,0.2003
+Tipaza,Jan 10,0.914,0.2051
+Tipaza,Jan 11,1.052,0.2002
+Tipaza,Jan 12,1.069,0.2091
+Tipaza,Jan 13,0.989,0.1985
+Tipaza,Jan 14,0.964,0.201
+Tissemsilt,Jan 01,1.194,0.2047
+Tissemsilt,Jan 02,1.153,0.1985
+Tissemsilt,Jan 03,1.121,0.2044
+Tissemsilt,Jan 04,1.173,0.1975
+Tissemsilt,Jan 05,0.944,0.2005
+Tissemsilt,Jan 06,1.151,0.1928
+Tissemsilt,Jan 07,1.247,0.1985
+Tissemsilt,Jan 08,1.085,0.1913
+Tissemsilt,Jan 09,1.064,0.198
+Tissemsilt,Jan 10,1.018,0.1993
+Tissemsilt,Jan 11,1.163,0.2051
+Tissemsilt,Jan 12,1.189,0.1925
+Tissemsilt,Jan 13,1.066,0.1988
+Tissemsilt,Jan 14,1.101,0.2044
+Tizi Ouzou,Jan 01,1.225,0.1931
+Tizi Ouzou,Jan 02,1.297,0.1912
+Tizi Ouzou,Jan 03,1.237,0.1918
+Tizi Ouzou,Jan 04,1.201,0.1902
+Tizi Ouzou,Jan 05,1.289,0.1912
+Tizi Ouzou,Jan 06,1.242,0.1926
+Tizi Ouzou,Jan 07,1.269,0.1927
+Tizi Ouzou,Jan 08,1.298,0.1931
+Tizi Ouzou,Jan 09,1.218,0.193
+Tizi Ouzou,Jan 10,1.217,0.1909
+Tizi Ouzou,Jan 11,1.199,0.1902
+Tizi Ouzou,Jan 12,1.318,0.1931
+Tizi Ouzou,Jan 13,1.292,0.1859
+Tizi Ouzou,Jan 14,1.25,0.1917
+Tlemcen,Jan 01,1.057,0.2056
+Tlemcen,Jan 02,1.056,0.207
+Tlemcen,Jan 03,0.995,0.1996
+Tlemcen,Jan 04,1.11,0.205
+Tlemcen,Jan 05,1.047,0.2051
+Tlemcen,Jan 06,1.108,0.2091
+Tlemcen,Jan 07,1.024,0.2067
+Tlemcen,Jan 08,1.078,0.2066
+Tlemcen,Jan 09,1.16,0.2125
+Tlemcen,Jan 10,1.077,0.2114
+Tlemcen,Jan 11,1.133,0.1984
+Tlemcen,Jan 12,1.125,0.2095
+Tlemcen,Jan 13,1.086,0.212
+Tlemcen,Jan 14,1.023,0.2081
+Touggourt,Jan 01,1.104,0.2007
+Touggourt,Jan 02,1.096,0.2036
+Touggourt,Jan 03,1.034,0.208
+Touggourt,Jan 04,1.033,0.1979
+Touggourt,Jan 05,1.151,0.2061
+Touggourt,Jan 06,1.021,0.1925
+Touggourt,Jan 07,1.089,0.2026
+Touggourt,Jan 08,1.06,0.2002
+Touggourt,Jan 09,0.984,0.2059
+Touggourt,Jan 10,1.056,0.1986
+Touggourt,Jan 11,1.043,0.1908
+Touggourt,Jan 12,1.026,0.2003
+Touggourt,Jan 13,1.071,0.1996
+Touggourt,Jan 14,1.16,0.192

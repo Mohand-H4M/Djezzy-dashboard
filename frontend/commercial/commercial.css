@@ -1,0 +1,3 @@
+/* ── Commercial page – specific styles ────────────────────────── */
+/* Taller charts for horizontal bar charts */
+.chart-wrap.tall canvas { max-height: 320px; }

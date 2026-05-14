@@ -1,0 +1,229 @@
+wilaya_name,technology,count
+Adrar,3G,35
+Adrar,4G,114
+Adrar,5G,25
+Adrar,UNKNOWN,1
+Ain Defla,3G,30
+Ain Defla,4G,68
+Ain Defla,5G,18
+Ain Defla,UNKNOWN,1
+Ain Temouchent,3G,27
+Ain Temouchent,4G,96
+Ain Temouchent,5G,11
+Ain Temouchent,UNKNOWN,1
+Alger,3G,174
+Alger,4G,645
+Alger,5G,147
+Alger,UNKNOWN,19
+Annaba,3G,53
+Annaba,4G,230
+Annaba,5G,42
+Annaba,UNKNOWN,3
+Batna,3G,66
+Batna,4G,213
+Batna,5G,40
+Batna,UNKNOWN,8
+Bechar,3G,23
+Bechar,4G,71
+Bechar,5G,11
+Bechar,UNKNOWN,1
+Bejaia,3G,63
+Bejaia,4G,213
+Bejaia,5G,47
+Bejaia,UNKNOWN,5
+Beni Abbes,3G,24
+Beni Abbes,4G,98
+Beni Abbes,5G,12
+Beni Abbes,UNKNOWN,2
+Biskra,3G,52
+Biskra,4G,149
+Biskra,5G,37
+Biskra,UNKNOWN,3
+Blida,3G,73
+Blida,4G,294
+Blida,5G,46
+Blida,UNKNOWN,3
+Bordj Badji Mokhtar,3G,28
+Bordj Badji Mokhtar,4G,59
+Bordj Badji Mokhtar,5G,12
+Bordj Badji Mokhtar,UNKNOWN,2
+Bordj Bou Arreridj,3G,37
+Bordj Bou Arreridj,4G,113
+Bordj Bou Arreridj,5G,19
+Bordj Bou Arreridj,UNKNOWN,1
+Bouira,3G,22
+Bouira,4G,64
+Bouira,5G,15
+Bouira,UNKNOWN,1
+Boumerdes,3G,52
+Boumerdes,4G,178
+Boumerdes,5G,47
+Boumerdes,UNKNOWN,7
+Chlef,3G,24
+Chlef,4G,64
+Chlef,5G,11
+Chlef,UNKNOWN,3
+Constantine,3G,91
+Constantine,4G,374
+Constantine,5G,68
+Constantine,UNKNOWN,14
+Djanet,3G,39
+Djanet,4G,123
+Djanet,5G,21
+Djanet,UNKNOWN,6
+Djelfa,3G,54
+Djelfa,4G,187
+Djelfa,5G,22
+Djelfa,UNKNOWN,10
+El Bayadh,3G,24
+El Bayadh,4G,79
+El Bayadh,5G,10
+El Bayadh,UNKNOWN,5
+El Meghaier,3G,38
+El Meghaier,4G,95
+El Meghaier,5G,16
+El Meghaier,UNKNOWN,2
+El Meniaa,3G,25
+El Meniaa,4G,112
+El Meniaa,5G,23
+El Meniaa,UNKNOWN,2
+El Oued,3G,26
+El Oued,4G,130
+El Oued,5G,24
+El Oued,UNKNOWN,5
+El Tarf,3G,14
+El Tarf,4G,58
+El Tarf,5G,16
+Ghardaia,3G,17
+Ghardaia,4G,75
+Ghardaia,5G,10
+Guelma,3G,16
+Guelma,4G,57
+Guelma,5G,16
+Guelma,UNKNOWN,2
+Illizi,3G,23
+Illizi,4G,105
+Illizi,5G,21
+Illizi,UNKNOWN,1
+In Guezzam,3G,18
+In Guezzam,4G,90
+In Guezzam,5G,15
+In Guezzam,UNKNOWN,1
+In Salah,3G,32
+In Salah,4G,105
+In Salah,5G,32
+In Salah,UNKNOWN,3
+Jijel,3G,12
+Jijel,4G,63
+Jijel,5G,13
+Jijel,UNKNOWN,3
+Khenchela,3G,23
+Khenchela,4G,93
+Khenchela,5G,27
+Khenchela,UNKNOWN,4
+Laghouat,3G,16
+Laghouat,4G,64
+Laghouat,5G,8
+Laghouat,UNKNOWN,2
+MSila,3G,41
+MSila,4G,163
+MSila,5G,39
+MSila,UNKNOWN,9
+Mascara,3G,34
+Mascara,4G,119
+Mascara,5G,23
+Mascara,UNKNOWN,9
+Medea,3G,51
+Medea,4G,178
+Medea,5G,39
+Medea,UNKNOWN,5
+Mila,3G,16
+Mila,4G,62
+Mila,5G,24
+Mila,UNKNOWN,6
+Mostaganem,3G,30
+Mostaganem,4G,124
+Mostaganem,5G,28
+Mostaganem,UNKNOWN,5
+Naama,3G,37
+Naama,4G,126
+Naama,5G,29
+Naama,UNKNOWN,2
+Oran,3G,130
+Oran,4G,530
+Oran,5G,87
+Oran,UNKNOWN,19
+Ouargla,3G,36
+Ouargla,4G,176
+Ouargla,5G,27
+Ouargla,UNKNOWN,2
+Ouled Djellal,3G,34
+Ouled Djellal,4G,82
+Ouled Djellal,5G,17
+Ouled Djellal,UNKNOWN,4
+Oum El Bouaghi,3G,27
+Oum El Bouaghi,4G,128
+Oum El Bouaghi,5G,29
+Oum El Bouaghi,UNKNOWN,5
+Relizane,3G,16
+Relizane,4G,62
+Relizane,5G,19
+Relizane,UNKNOWN,3
+Saida,3G,23
+Saida,4G,74
+Saida,5G,19
+Saida,UNKNOWN,1
+Setif,3G,76
+Setif,4G,321
+Setif,5G,56
+Setif,UNKNOWN,6
+Sidi Bel Abbes,3G,37
+Sidi Bel Abbes,4G,95
+Sidi Bel Abbes,5G,24
+Sidi Bel Abbes,UNKNOWN,2
+Skikda,3G,19
+Skikda,4G,76
+Skikda,5G,20
+Skikda,UNKNOWN,4
+Souk Ahras,3G,25
+Souk Ahras,4G,88
+Souk Ahras,5G,19
+Souk Ahras,UNKNOWN,3
+Tamanrasset,3G,31
+Tamanrasset,4G,119
+Tamanrasset,5G,28
+Tamanrasset,UNKNOWN,4
+Tebessa,3G,41
+Tebessa,4G,119
+Tebessa,5G,23
+Tebessa,UNKNOWN,7
+Tiaret,3G,9
+Tiaret,4G,74
+Tiaret,5G,11
+Tiaret,UNKNOWN,6
+Timimoun,3G,31
+Timimoun,4G,90
+Timimoun,5G,19
+Tindouf,3G,32
+Tindouf,4G,124
+Tindouf,5G,34
+Tindouf,UNKNOWN,4
+Tipaza,3G,24
+Tipaza,4G,75
+Tipaza,5G,23
+Tipaza,UNKNOWN,4
+Tissemsilt,3G,15
+Tissemsilt,4G,79
+Tissemsilt,5G,14
+Tissemsilt,UNKNOWN,1
+Tizi Ouzou,3G,68
+Tizi Ouzou,4G,233
+Tizi Ouzou,5G,43
+Tizi Ouzou,UNKNOWN,6
+Tlemcen,3G,26
+Tlemcen,4G,104
+Tlemcen,5G,30
+Tlemcen,UNKNOWN,3
+Touggourt,3G,13
+Touggourt,4G,67
+Touggourt,5G,13

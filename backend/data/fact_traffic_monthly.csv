@@ -1,0 +1,813 @@
+wilaya_name,month,total_traffic_gb
+Adrar,Jan 01,16737.49
+Adrar,Jan 02,16830.46
+Adrar,Jan 03,17866.3
+Adrar,Jan 04,16841.17
+Adrar,Jan 05,16383.2
+Adrar,Jan 06,17139.27
+Adrar,Jan 07,17696.66
+Adrar,Jan 08,18456.41
+Adrar,Jan 09,16892.42
+Adrar,Jan 10,17963.32
+Adrar,Jan 11,16191.71
+Adrar,Jan 12,17128.3
+Adrar,Jan 13,17494.87
+Adrar,Jan 14,17884.72
+Ain Defla,Jan 01,7424.49
+Ain Defla,Jan 02,7118.58
+Ain Defla,Jan 03,7101.77
+Ain Defla,Jan 04,6775.9
+Ain Defla,Jan 05,7142.4
+Ain Defla,Jan 06,7557.88
+Ain Defla,Jan 07,7162.43
+Ain Defla,Jan 08,7398.17
+Ain Defla,Jan 09,7409.27
+Ain Defla,Jan 10,7499.95
+Ain Defla,Jan 11,6865.5
+Ain Defla,Jan 12,6802.66
+Ain Defla,Jan 13,7116.37
+Ain Defla,Jan 14,7002.44
+Ain Temouchent,Jan 01,7738.0
+Ain Temouchent,Jan 02,8076.3
+Ain Temouchent,Jan 03,7463.02
+Ain Temouchent,Jan 04,7135.09
+Ain Temouchent,Jan 05,7210.44
+Ain Temouchent,Jan 06,8123.06
+Ain Temouchent,Jan 07,7902.87
+Ain Temouchent,Jan 08,7552.12
+Ain Temouchent,Jan 09,8427.85
+Ain Temouchent,Jan 10,7810.26
+Ain Temouchent,Jan 11,7142.47
+Ain Temouchent,Jan 12,7395.83
+Ain Temouchent,Jan 13,7824.26
+Ain Temouchent,Jan 14,7767.59
+Alger,Jan 01,131543.78
+Alger,Jan 02,131778.66
+Alger,Jan 03,134070.11
+Alger,Jan 04,124052.54
+Alger,Jan 05,124527.5
+Alger,Jan 06,131990.42
+Alger,Jan 07,133120.97
+Alger,Jan 08,130936.69
+Alger,Jan 09,132210.13
+Alger,Jan 10,135952.69
+Alger,Jan 11,126707.97
+Alger,Jan 12,121651.51
+Alger,Jan 13,133403.45
+Alger,Jan 14,132552.78
+Annaba,Jan 01,43677.05
+Annaba,Jan 02,42878.02
+Annaba,Jan 03,42643.41
+Annaba,Jan 04,40318.73
+Annaba,Jan 05,41176.93
+Annaba,Jan 06,42059.28
+Annaba,Jan 07,43141.42
+Annaba,Jan 08,43712.18
+Annaba,Jan 09,44226.36
+Annaba,Jan 10,43325.48
+Annaba,Jan 11,39613.46
+Annaba,Jan 12,40803.36
+Annaba,Jan 13,44507.58
+Annaba,Jan 14,43294.31
+Batna,Jan 01,42790.58
+Batna,Jan 02,42885.13
+Batna,Jan 03,42237.07
+Batna,Jan 04,40169.87
+Batna,Jan 05,39370.08
+Batna,Jan 06,41792.87
+Batna,Jan 07,42700.77
+Batna,Jan 08,42478.31
+Batna,Jan 09,40907.32
+Batna,Jan 10,40358.14
+Batna,Jan 11,40763.39
+Batna,Jan 12,39105.82
+Batna,Jan 13,42863.94
+Batna,Jan 14,42434.84
+Bechar,Jan 01,7419.59
+Bechar,Jan 02,7640.63
+Bechar,Jan 03,7052.93
+Bechar,Jan 04,6851.88
+Bechar,Jan 05,7133.36
+Bechar,Jan 06,7273.81
+Bechar,Jan 07,7034.34
+Bechar,Jan 08,7148.52
+Bechar,Jan 09,7137.52
+Bechar,Jan 10,7455.68
+Bechar,Jan 11,6767.7
+Bechar,Jan 12,7166.58
+Bechar,Jan 13,6953.12
+Bechar,Jan 14,7253.41
+Bejaia,Jan 01,45430.72
+Bejaia,Jan 02,44813.03
+Bejaia,Jan 03,45089.94
+Bejaia,Jan 04,42650.75
+Bejaia,Jan 05,42281.43
+Bejaia,Jan 06,45436.15
+Bejaia,Jan 07,44998.0
+Bejaia,Jan 08,45117.08
+Bejaia,Jan 09,44899.24
+Bejaia,Jan 10,47156.91
+Bejaia,Jan 11,42459.78
+Bejaia,Jan 12,42502.38
+Bejaia,Jan 13,46482.36
+Bejaia,Jan 14,45932.76
+Beni Abbes,Jan 01,7207.87
+Beni Abbes,Jan 02,7453.59
+Beni Abbes,Jan 03,7165.18
+Beni Abbes,Jan 04,6792.7
+Beni Abbes,Jan 05,6596.67
+Beni Abbes,Jan 06,7219.34
+Beni Abbes,Jan 07,7572.99
+Beni Abbes,Jan 08,7319.28
+Beni Abbes,Jan 09,7181.28
+Beni Abbes,Jan 10,7308.34
+Beni Abbes,Jan 11,6936.21
+Beni Abbes,Jan 12,6699.27
+Beni Abbes,Jan 13,7234.96
+Beni Abbes,Jan 14,7310.33
+Biskra,Jan 01,24106.5
+Biskra,Jan 02,23478.97
+Biskra,Jan 03,22907.53
+Biskra,Jan 04,22933.2
+Biskra,Jan 05,21665.04
+Biskra,Jan 06,24338.17
+Biskra,Jan 07,23255.93
+Biskra,Jan 08,24456.36
+Biskra,Jan 09,23327.48
+Biskra,Jan 10,23488.89
+Biskra,Jan 11,22185.73
+Biskra,Jan 12,22488.84
+Biskra,Jan 13,23968.53
+Biskra,Jan 14,23715.71
+Blida,Jan 01,56264.15
+Blida,Jan 02,55281.94
+Blida,Jan 03,53573.19
+Blida,Jan 04,52583.72
+Blida,Jan 05,51304.49
+Blida,Jan 06,56152.61
+Blida,Jan 07,56504.74
+Blida,Jan 08,56096.52
+Blida,Jan 09,56537.05
+Blida,Jan 10,56943.95
+Blida,Jan 11,54239.5
+Blida,Jan 12,52685.84
+Blida,Jan 13,55196.69
+Blida,Jan 14,56766.42
+Bordj Badji Mokhtar,Jan 01,5633.63
+Bordj Badji Mokhtar,Jan 02,5549.56
+Bordj Badji Mokhtar,Jan 03,6107.07
+Bordj Badji Mokhtar,Jan 04,5241.93
+Bordj Badji Mokhtar,Jan 05,5480.43
+Bordj Badji Mokhtar,Jan 06,5789.02
+Bordj Badji Mokhtar,Jan 07,5525.15
+Bordj Badji Mokhtar,Jan 08,5742.35
+Bordj Badji Mokhtar,Jan 09,6024.63
+Bordj Badji Mokhtar,Jan 10,5544.09
+Bordj Badji Mokhtar,Jan 11,5817.29
+Bordj Badji Mokhtar,Jan 12,5297.06
+Bordj Badji Mokhtar,Jan 13,5612.37
+Bordj Badji Mokhtar,Jan 14,5924.74
+Bordj Bou Arreridj,Jan 01,15537.72
+Bordj Bou Arreridj,Jan 02,14794.92
+Bordj Bou Arreridj,Jan 03,15000.91
+Bordj Bou Arreridj,Jan 04,14072.87
+Bordj Bou Arreridj,Jan 05,13468.75
+Bordj Bou Arreridj,Jan 06,14725.0
+Bordj Bou Arreridj,Jan 07,15039.44
+Bordj Bou Arreridj,Jan 08,14973.58
+Bordj Bou Arreridj,Jan 09,15324.74
+Bordj Bou Arreridj,Jan 10,15034.66
+Bordj Bou Arreridj,Jan 11,14638.19
+Bordj Bou Arreridj,Jan 12,14084.37
+Bordj Bou Arreridj,Jan 13,14863.75
+Bordj Bou Arreridj,Jan 14,14353.76
+Bouira,Jan 01,6112.78
+Bouira,Jan 02,5719.22
+Bouira,Jan 03,6093.66
+Bouira,Jan 04,5289.94
+Bouira,Jan 05,4966.46
+Bouira,Jan 06,5535.91
+Bouira,Jan 07,5348.15
+Bouira,Jan 08,5482.18
+Bouira,Jan 09,5577.47
+Bouira,Jan 10,5807.82
+Bouira,Jan 11,5415.33
+Bouira,Jan 12,5043.78
+Bouira,Jan 13,5638.57
+Bouira,Jan 14,5454.34
+Boumerdes,Jan 01,37301.6
+Boumerdes,Jan 02,37845.47
+Boumerdes,Jan 03,37457.27
+Boumerdes,Jan 04,34933.73
+Boumerdes,Jan 05,35523.93
+Boumerdes,Jan 06,37828.74
+Boumerdes,Jan 07,38071.37
+Boumerdes,Jan 08,37360.6
+Boumerdes,Jan 09,37644.8
+Boumerdes,Jan 10,37272.48
+Boumerdes,Jan 11,34725.59
+Boumerdes,Jan 12,34540.67
+Boumerdes,Jan 13,36994.59
+Boumerdes,Jan 14,36898.91
+Chlef,Jan 01,5903.32
+Chlef,Jan 02,5416.66
+Chlef,Jan 03,5201.64
+Chlef,Jan 04,5532.05
+Chlef,Jan 05,4924.42
+Chlef,Jan 06,5560.49
+Chlef,Jan 07,5992.03
+Chlef,Jan 08,5426.27
+Chlef,Jan 09,5732.17
+Chlef,Jan 10,5779.25
+Chlef,Jan 11,5419.56
+Chlef,Jan 12,5277.0
+Chlef,Jan 13,5501.65
+Chlef,Jan 14,5977.63
+Constantine,Jan 01,73187.07
+Constantine,Jan 02,71889.78
+Constantine,Jan 03,73981.75
+Constantine,Jan 04,67528.24
+Constantine,Jan 05,68158.42
+Constantine,Jan 06,71933.97
+Constantine,Jan 07,72193.03
+Constantine,Jan 08,71436.05
+Constantine,Jan 09,72979.22
+Constantine,Jan 10,73834.15
+Constantine,Jan 11,67825.63
+Constantine,Jan 12,67386.89
+Constantine,Jan 13,73110.29
+Constantine,Jan 14,72699.47
+Djanet,Jan 01,18245.21
+Djanet,Jan 02,18922.8
+Djanet,Jan 03,18980.32
+Djanet,Jan 04,17316.85
+Djanet,Jan 05,18269.78
+Djanet,Jan 06,19231.95
+Djanet,Jan 07,19006.07
+Djanet,Jan 08,19803.11
+Djanet,Jan 09,19214.15
+Djanet,Jan 10,18772.73
+Djanet,Jan 11,17367.95
+Djanet,Jan 12,17813.47
+Djanet,Jan 13,18911.93
+Djanet,Jan 14,19855.63
+Djelfa,Jan 01,33301.51
+Djelfa,Jan 02,33223.95
+Djelfa,Jan 03,32444.14
+Djelfa,Jan 04,32275.94
+Djelfa,Jan 05,31140.01
+Djelfa,Jan 06,33840.64
+Djelfa,Jan 07,32988.25
+Djelfa,Jan 08,32904.65
+Djelfa,Jan 09,32744.42
+Djelfa,Jan 10,33723.12
+Djelfa,Jan 11,31495.21
+Djelfa,Jan 12,30848.89
+Djelfa,Jan 13,33572.14
+Djelfa,Jan 14,33538.23
+El Bayadh,Jan 01,6954.97
+El Bayadh,Jan 02,7067.83
+El Bayadh,Jan 03,7291.57
+El Bayadh,Jan 04,6516.74
+El Bayadh,Jan 05,6834.01
+El Bayadh,Jan 06,7278.82
+El Bayadh,Jan 07,7279.15
+El Bayadh,Jan 08,7191.83
+El Bayadh,Jan 09,6802.31
+El Bayadh,Jan 10,6821.56
+El Bayadh,Jan 11,7158.87
+El Bayadh,Jan 12,6637.61
+El Bayadh,Jan 13,7316.81
+El Bayadh,Jan 14,6901.25
+El Meghaier,Jan 01,13742.44
+El Meghaier,Jan 02,13924.56
+El Meghaier,Jan 03,13609.7
+El Meghaier,Jan 04,12995.73
+El Meghaier,Jan 05,12424.96
+El Meghaier,Jan 06,13691.28
+El Meghaier,Jan 07,13450.5
+El Meghaier,Jan 08,13208.99
+El Meghaier,Jan 09,13720.27
+El Meghaier,Jan 10,14332.49
+El Meghaier,Jan 11,12240.84
+El Meghaier,Jan 12,12321.67
+El Meghaier,Jan 13,13862.29
+El Meghaier,Jan 14,13791.11
+El Meniaa,Jan 01,14325.31
+El Meniaa,Jan 02,14328.29
+El Meniaa,Jan 03,14930.74
+El Meniaa,Jan 04,13495.21
+El Meniaa,Jan 05,13643.54
+El Meniaa,Jan 06,14424.0
+El Meniaa,Jan 07,14573.93
+El Meniaa,Jan 08,14204.93
+El Meniaa,Jan 09,14525.55
+El Meniaa,Jan 10,14102.22
+El Meniaa,Jan 11,13979.3
+El Meniaa,Jan 12,14548.89
+El Meniaa,Jan 13,14091.74
+El Meniaa,Jan 14,14957.39
+El Oued,Jan 01,19776.45
+El Oued,Jan 02,20210.07
+El Oued,Jan 03,19807.4
+El Oued,Jan 04,17852.75
+El Oued,Jan 05,18764.36
+El Oued,Jan 06,19462.98
+El Oued,Jan 07,19478.94
+El Oued,Jan 08,20355.31
+El Oued,Jan 09,19854.63
+El Oued,Jan 10,19972.41
+El Oued,Jan 11,19321.16
+El Oued,Jan 12,19119.39
+El Oued,Jan 13,19755.62
+El Oued,Jan 14,18854.48
+El Tarf,Jan 01,6244.05
+El Tarf,Jan 02,6157.0
+El Tarf,Jan 03,6272.17
+El Tarf,Jan 04,5787.39
+El Tarf,Jan 05,5441.04
+El Tarf,Jan 06,6246.27
+El Tarf,Jan 07,6034.22
+El Tarf,Jan 08,6094.09
+El Tarf,Jan 09,6260.19
+El Tarf,Jan 10,5884.85
+El Tarf,Jan 11,5904.97
+El Tarf,Jan 12,5823.35
+El Tarf,Jan 13,6239.68
+El Tarf,Jan 14,5849.97
+Ghardaia,Jan 01,7215.53
+Ghardaia,Jan 02,6736.0
+Ghardaia,Jan 03,6928.86
+Ghardaia,Jan 04,6596.37
+Ghardaia,Jan 05,6219.22
+Ghardaia,Jan 06,6902.78
+Ghardaia,Jan 07,6673.46
+Ghardaia,Jan 08,6622.38
+Ghardaia,Jan 09,6514.33
+Ghardaia,Jan 10,6664.12
+Ghardaia,Jan 11,6246.52
+Ghardaia,Jan 12,6317.24
+Ghardaia,Jan 13,7203.83
+Ghardaia,Jan 14,7059.2
+Guelma,Jan 01,6608.26
+Guelma,Jan 02,6974.69
+Guelma,Jan 03,6479.3
+Guelma,Jan 04,6288.07
+Guelma,Jan 05,6097.2
+Guelma,Jan 06,6598.34
+Guelma,Jan 07,6576.65
+Guelma,Jan 08,6382.6
+Guelma,Jan 09,6190.22
+Guelma,Jan 10,6523.77
+Guelma,Jan 11,6161.58
+Guelma,Jan 12,5576.14
+Guelma,Jan 13,5997.88
+Guelma,Jan 14,6309.58
+Illizi,Jan 01,16551.03
+Illizi,Jan 02,15669.84
+Illizi,Jan 03,15409.59
+Illizi,Jan 04,14329.61
+Illizi,Jan 05,14622.34
+Illizi,Jan 06,15148.52
+Illizi,Jan 07,15783.35
+Illizi,Jan 08,16388.76
+Illizi,Jan 09,15449.21
+Illizi,Jan 10,15689.33
+Illizi,Jan 11,15123.36
+Illizi,Jan 12,14829.07
+Illizi,Jan 13,16416.76
+Illizi,Jan 14,15627.37
+In Guezzam,Jan 01,7891.76
+In Guezzam,Jan 02,8314.57
+In Guezzam,Jan 03,8321.94
+In Guezzam,Jan 04,7726.35
+In Guezzam,Jan 05,7820.04
+In Guezzam,Jan 06,8319.74
+In Guezzam,Jan 07,7936.04
+In Guezzam,Jan 08,8203.19
+In Guezzam,Jan 09,8272.81
+In Guezzam,Jan 10,8502.6
+In Guezzam,Jan 11,7342.62
+In Guezzam,Jan 12,7252.71
+In Guezzam,Jan 13,8331.47
+In Guezzam,Jan 14,8631.01
+In Salah,Jan 01,18152.11
+In Salah,Jan 02,18709.44
+In Salah,Jan 03,18878.73
+In Salah,Jan 04,16967.38
+In Salah,Jan 05,17055.15
+In Salah,Jan 06,18296.43
+In Salah,Jan 07,18365.83
+In Salah,Jan 08,17618.07
+In Salah,Jan 09,18024.79
+In Salah,Jan 10,19029.7
+In Salah,Jan 11,16642.17
+In Salah,Jan 12,17311.75
+In Salah,Jan 13,17484.5
+In Salah,Jan 14,18743.2
+Jijel,Jan 01,7242.41
+Jijel,Jan 02,7286.87
+Jijel,Jan 03,6831.55
+Jijel,Jan 04,6818.77
+Jijel,Jan 05,6623.76
+Jijel,Jan 06,6997.99
+Jijel,Jan 07,7144.59
+Jijel,Jan 08,6939.01
+Jijel,Jan 09,6807.92
+Jijel,Jan 10,6847.32
+Jijel,Jan 11,6848.77
+Jijel,Jan 12,6332.88
+Jijel,Jan 13,7186.82
+Jijel,Jan 14,6965.76
+Khenchela,Jan 01,14431.66
+Khenchela,Jan 02,14426.05
+Khenchela,Jan 03,15345.3
+Khenchela,Jan 04,13476.07
+Khenchela,Jan 05,13971.74
+Khenchela,Jan 06,14490.69
+Khenchela,Jan 07,13961.83
+Khenchela,Jan 08,14266.29
+Khenchela,Jan 09,15246.71
+Khenchela,Jan 10,14594.24
+Khenchela,Jan 11,14376.58
+Khenchela,Jan 12,13515.04
+Khenchela,Jan 13,15164.96
+Khenchela,Jan 14,15016.23
+Laghouat,Jan 01,5942.94
+Laghouat,Jan 02,5749.95
+Laghouat,Jan 03,5967.05
+Laghouat,Jan 04,5973.88
+Laghouat,Jan 05,5111.68
+Laghouat,Jan 06,6145.82
+Laghouat,Jan 07,5373.35
+Laghouat,Jan 08,5995.31
+Laghouat,Jan 09,6026.15
+Laghouat,Jan 10,5834.98
+Laghouat,Jan 11,5573.0
+Laghouat,Jan 12,5315.46
+Laghouat,Jan 13,6026.88
+Laghouat,Jan 14,5690.12
+MSila,Jan 01,33235.89
+MSila,Jan 02,32522.8
+MSila,Jan 03,32775.06
+MSila,Jan 04,31814.83
+MSila,Jan 05,31494.6
+MSila,Jan 06,33416.1
+MSila,Jan 07,34026.85
+MSila,Jan 08,34253.2
+MSila,Jan 09,32758.47
+MSila,Jan 10,32849.8
+MSila,Jan 11,31570.54
+MSila,Jan 12,31789.0
+MSila,Jan 13,32682.48
+MSila,Jan 14,33654.79
+Mascara,Jan 01,18272.56
+Mascara,Jan 02,19098.78
+Mascara,Jan 03,18132.03
+Mascara,Jan 04,17442.72
+Mascara,Jan 05,16520.63
+Mascara,Jan 06,17947.93
+Mascara,Jan 07,17613.53
+Mascara,Jan 08,18392.76
+Mascara,Jan 09,18522.22
+Mascara,Jan 10,17713.57
+Mascara,Jan 11,16430.12
+Mascara,Jan 12,16547.81
+Mascara,Jan 13,18154.47
+Mascara,Jan 14,18925.05
+Medea,Jan 01,37486.66
+Medea,Jan 02,36856.84
+Medea,Jan 03,36450.56
+Medea,Jan 04,34100.85
+Medea,Jan 05,35222.25
+Medea,Jan 06,37492.97
+Medea,Jan 07,36796.24
+Medea,Jan 08,37103.52
+Medea,Jan 09,36470.4
+Medea,Jan 10,36319.71
+Medea,Jan 11,34547.76
+Medea,Jan 12,34751.76
+Medea,Jan 13,36358.27
+Medea,Jan 14,36458.86
+Mila,Jan 01,7609.3
+Mila,Jan 02,7408.84
+Mila,Jan 03,7437.41
+Mila,Jan 04,6826.04
+Mila,Jan 05,6892.57
+Mila,Jan 06,7722.59
+Mila,Jan 07,7177.3
+Mila,Jan 08,7202.38
+Mila,Jan 09,7815.86
+Mila,Jan 10,7563.55
+Mila,Jan 11,7316.06
+Mila,Jan 12,7247.95
+Mila,Jan 13,7653.13
+Mila,Jan 14,7467.84
+Mostaganem,Jan 01,18415.87
+Mostaganem,Jan 02,19487.46
+Mostaganem,Jan 03,18325.75
+Mostaganem,Jan 04,17470.83
+Mostaganem,Jan 05,16665.11
+Mostaganem,Jan 06,18577.86
+Mostaganem,Jan 07,19101.06
+Mostaganem,Jan 08,19334.83
+Mostaganem,Jan 09,18978.64
+Mostaganem,Jan 10,18627.02
+Mostaganem,Jan 11,17358.78
+Mostaganem,Jan 12,16966.05
+Mostaganem,Jan 13,18754.26
+Mostaganem,Jan 14,17252.84
+Naama,Jan 01,19547.65
+Naama,Jan 02,18361.92
+Naama,Jan 03,19756.23
+Naama,Jan 04,17324.2
+Naama,Jan 05,17943.69
+Naama,Jan 06,19042.79
+Naama,Jan 07,20167.0
+Naama,Jan 08,18723.78
+Naama,Jan 09,18657.59
+Naama,Jan 10,19369.84
+Naama,Jan 11,18281.56
+Naama,Jan 12,17699.89
+Naama,Jan 13,19040.84
+Naama,Jan 14,19457.17
+Oran,Jan 01,102853.28
+Oran,Jan 02,101437.61
+Oran,Jan 03,103133.47
+Oran,Jan 04,96429.08
+Oran,Jan 05,96987.24
+Oran,Jan 06,103161.54
+Oran,Jan 07,102760.47
+Oran,Jan 08,103131.77
+Oran,Jan 09,103649.31
+Oran,Jan 10,104782.31
+Oran,Jan 11,96979.06
+Oran,Jan 12,96073.04
+Oran,Jan 13,102476.19
+Oran,Jan 14,103089.4
+Ouargla,Jan 01,25015.07
+Ouargla,Jan 02,24229.17
+Ouargla,Jan 03,24338.24
+Ouargla,Jan 04,23067.6
+Ouargla,Jan 05,22692.05
+Ouargla,Jan 06,25217.07
+Ouargla,Jan 07,24278.9
+Ouargla,Jan 08,24407.42
+Ouargla,Jan 09,24807.24
+Ouargla,Jan 10,23846.51
+Ouargla,Jan 11,23535.79
+Ouargla,Jan 12,23698.16
+Ouargla,Jan 13,25250.63
+Ouargla,Jan 14,24640.54
+Ouled Djellal,Jan 01,9468.95
+Ouled Djellal,Jan 02,9154.08
+Ouled Djellal,Jan 03,8871.48
+Ouled Djellal,Jan 04,8544.34
+Ouled Djellal,Jan 05,8622.22
+Ouled Djellal,Jan 06,9551.43
+Ouled Djellal,Jan 07,9332.58
+Ouled Djellal,Jan 08,8842.14
+Ouled Djellal,Jan 09,9068.18
+Ouled Djellal,Jan 10,9081.29
+Ouled Djellal,Jan 11,8374.73
+Ouled Djellal,Jan 12,8631.84
+Ouled Djellal,Jan 13,8982.99
+Ouled Djellal,Jan 14,9304.68
+Oum El Bouaghi,Jan 01,19374.33
+Oum El Bouaghi,Jan 02,19681.69
+Oum El Bouaghi,Jan 03,18937.86
+Oum El Bouaghi,Jan 04,19296.05
+Oum El Bouaghi,Jan 05,19044.92
+Oum El Bouaghi,Jan 06,20191.72
+Oum El Bouaghi,Jan 07,19882.28
+Oum El Bouaghi,Jan 08,19374.65
+Oum El Bouaghi,Jan 09,20210.08
+Oum El Bouaghi,Jan 10,19653.6
+Oum El Bouaghi,Jan 11,18643.4
+Oum El Bouaghi,Jan 12,19295.04
+Oum El Bouaghi,Jan 13,19664.47
+Oum El Bouaghi,Jan 14,19973.02
+Relizane,Jan 01,6286.43
+Relizane,Jan 02,6759.29
+Relizane,Jan 03,6282.28
+Relizane,Jan 04,5891.42
+Relizane,Jan 05,6034.4
+Relizane,Jan 06,5885.28
+Relizane,Jan 07,6589.03
+Relizane,Jan 08,6112.71
+Relizane,Jan 09,6391.74
+Relizane,Jan 10,6164.96
+Relizane,Jan 11,6163.9
+Relizane,Jan 12,5996.64
+Relizane,Jan 13,6496.69
+Relizane,Jan 14,6430.34
+Saida,Jan 01,7492.69
+Saida,Jan 02,7231.66
+Saida,Jan 03,7502.12
+Saida,Jan 04,6788.0
+Saida,Jan 05,7051.15
+Saida,Jan 06,7507.33
+Saida,Jan 07,7432.34
+Saida,Jan 08,7470.67
+Saida,Jan 09,7401.29
+Saida,Jan 10,8074.41
+Saida,Jan 11,6947.63
+Saida,Jan 12,6629.39
+Saida,Jan 13,7492.52
+Saida,Jan 14,7073.4
+Setif,Jan 01,62249.92
+Setif,Jan 02,62670.66
+Setif,Jan 03,60937.84
+Setif,Jan 04,57815.68
+Setif,Jan 05,56552.78
+Setif,Jan 06,63501.96
+Setif,Jan 07,63145.73
+Setif,Jan 08,63093.7
+Setif,Jan 09,62657.37
+Setif,Jan 10,61969.08
+Setif,Jan 11,59233.04
+Setif,Jan 12,58869.11
+Setif,Jan 13,63159.11
+Setif,Jan 14,62534.41
+Sidi Bel Abbes,Jan 01,16219.01
+Sidi Bel Abbes,Jan 02,16691.99
+Sidi Bel Abbes,Jan 03,16576.24
+Sidi Bel Abbes,Jan 04,15179.3
+Sidi Bel Abbes,Jan 05,15677.01
+Sidi Bel Abbes,Jan 06,16103.85
+Sidi Bel Abbes,Jan 07,16873.84
+Sidi Bel Abbes,Jan 08,16343.17
+Sidi Bel Abbes,Jan 09,16735.09
+Sidi Bel Abbes,Jan 10,15952.33
+Sidi Bel Abbes,Jan 11,15547.42
+Sidi Bel Abbes,Jan 12,15292.83
+Sidi Bel Abbes,Jan 13,16002.24
+Sidi Bel Abbes,Jan 14,16425.7
+Skikda,Jan 01,8622.66
+Skikda,Jan 02,7903.52
+Skikda,Jan 03,8742.29
+Skikda,Jan 04,7940.1
+Skikda,Jan 05,8232.6
+Skikda,Jan 06,8395.45
+Skikda,Jan 07,8341.23
+Skikda,Jan 08,8316.86
+Skikda,Jan 09,8328.05
+Skikda,Jan 10,8345.68
+Skikda,Jan 11,7764.3
+Skikda,Jan 12,7578.74
+Skikda,Jan 13,8304.72
+Skikda,Jan 14,8604.41
+Souk Ahras,Jan 01,8430.27
+Souk Ahras,Jan 02,8201.55
+Souk Ahras,Jan 03,8826.95
+Souk Ahras,Jan 04,7683.61
+Souk Ahras,Jan 05,8130.84
+Souk Ahras,Jan 06,8564.27
+Souk Ahras,Jan 07,8355.87
+Souk Ahras,Jan 08,8587.15
+Souk Ahras,Jan 09,8406.86
+Souk Ahras,Jan 10,8616.42
+Souk Ahras,Jan 11,8010.44
+Souk Ahras,Jan 12,7913.44
+Souk Ahras,Jan 13,8588.69
+Souk Ahras,Jan 14,8943.49
+Tamanrasset,Jan 01,19891.69
+Tamanrasset,Jan 02,19631.03
+Tamanrasset,Jan 03,19448.11
+Tamanrasset,Jan 04,17899.89
+Tamanrasset,Jan 05,18739.86
+Tamanrasset,Jan 06,19595.32
+Tamanrasset,Jan 07,19573.52
+Tamanrasset,Jan 08,19753.1
+Tamanrasset,Jan 09,19514.94
+Tamanrasset,Jan 10,19695.09
+Tamanrasset,Jan 11,18061.92
+Tamanrasset,Jan 12,18046.73
+Tamanrasset,Jan 13,19073.65
+Tamanrasset,Jan 14,19217.76
+Tebessa,Jan 01,16576.43
+Tebessa,Jan 02,17763.49
+Tebessa,Jan 03,17363.95
+Tebessa,Jan 04,15560.22
+Tebessa,Jan 05,16027.04
+Tebessa,Jan 06,17484.7
+Tebessa,Jan 07,16691.15
+Tebessa,Jan 08,17200.48
+Tebessa,Jan 09,17508.11
+Tebessa,Jan 10,17433.77
+Tebessa,Jan 11,16176.07
+Tebessa,Jan 12,17080.38
+Tebessa,Jan 13,17661.75
+Tebessa,Jan 14,16924.58
+Tiaret,Jan 01,7005.66
+Tiaret,Jan 02,6099.35
+Tiaret,Jan 03,6653.15
+Tiaret,Jan 04,6015.51
+Tiaret,Jan 05,6267.12
+Tiaret,Jan 06,6614.99
+Tiaret,Jan 07,6550.34
+Tiaret,Jan 08,6997.84
+Tiaret,Jan 09,6380.42
+Tiaret,Jan 10,6649.72
+Tiaret,Jan 11,5820.58
+Tiaret,Jan 12,6104.17
+Tiaret,Jan 13,6646.07
+Tiaret,Jan 14,6931.75
+Timimoun,Jan 01,8036.54
+Timimoun,Jan 02,8922.62
+Timimoun,Jan 03,8055.46
+Timimoun,Jan 04,8178.0
+Timimoun,Jan 05,8068.31
+Timimoun,Jan 06,7852.33
+Timimoun,Jan 07,8311.82
+Timimoun,Jan 08,8767.45
+Timimoun,Jan 09,8144.98
+Timimoun,Jan 10,8469.48
+Timimoun,Jan 11,8086.27
+Timimoun,Jan 12,7719.07
+Timimoun,Jan 13,8293.37
+Timimoun,Jan 14,9008.1
+Tindouf,Jan 01,20865.47
+Tindouf,Jan 02,22077.12
+Tindouf,Jan 03,21629.15
+Tindouf,Jan 04,19034.36
+Tindouf,Jan 05,20144.92
+Tindouf,Jan 06,20994.03
+Tindouf,Jan 07,21335.05
+Tindouf,Jan 08,21435.37
+Tindouf,Jan 09,20600.2
+Tindouf,Jan 10,20717.91
+Tindouf,Jan 11,21624.67
+Tindouf,Jan 12,19718.37
+Tindouf,Jan 13,20309.6
+Tindouf,Jan 14,22041.61
+Tipaza,Jan 01,7956.93
+Tipaza,Jan 02,8248.81
+Tipaza,Jan 03,8693.96
+Tipaza,Jan 04,8505.71
+Tipaza,Jan 05,7985.93
+Tipaza,Jan 06,8614.57
+Tipaza,Jan 07,8230.02
+Tipaza,Jan 08,8690.75
+Tipaza,Jan 09,8546.29
+Tipaza,Jan 10,8648.61
+Tipaza,Jan 11,7907.17
+Tipaza,Jan 12,8318.74
+Tipaza,Jan 13,7873.51
+Tipaza,Jan 14,8575.49
+Tissemsilt,Jan 01,6607.55
+Tissemsilt,Jan 02,6652.84
+Tissemsilt,Jan 03,6940.94
+Tissemsilt,Jan 04,6085.75
+Tissemsilt,Jan 05,6466.32
+Tissemsilt,Jan 06,6455.82
+Tissemsilt,Jan 07,6861.75
+Tissemsilt,Jan 08,6129.73
+Tissemsilt,Jan 09,6813.1
+Tissemsilt,Jan 10,6519.34
+Tissemsilt,Jan 11,6391.81
+Tissemsilt,Jan 12,5946.63
+Tissemsilt,Jan 13,6547.61
+Tissemsilt,Jan 14,6621.84
+Tizi Ouzou,Jan 01,47245.08
+Tizi Ouzou,Jan 02,45422.96
+Tizi Ouzou,Jan 03,45762.37
+Tizi Ouzou,Jan 04,43083.56
+Tizi Ouzou,Jan 05,42208.32
+Tizi Ouzou,Jan 06,46180.47
+Tizi Ouzou,Jan 07,46593.71
+Tizi Ouzou,Jan 08,45710.88
+Tizi Ouzou,Jan 09,46103.01
+Tizi Ouzou,Jan 10,46556.31
+Tizi Ouzou,Jan 11,42158.53
+Tizi Ouzou,Jan 12,43016.2
+Tizi Ouzou,Jan 13,45052.83
+Tizi Ouzou,Jan 14,45682.09
+Tlemcen,Jan 01,15851.55
+Tlemcen,Jan 02,15944.69
+Tlemcen,Jan 03,15777.59
+Tlemcen,Jan 04,15197.25
+Tlemcen,Jan 05,15103.17
+Tlemcen,Jan 06,16672.77
+Tlemcen,Jan 07,15986.86
+Tlemcen,Jan 08,15829.32
+Tlemcen,Jan 09,16831.69
+Tlemcen,Jan 10,15896.02
+Tlemcen,Jan 11,14553.7
+Tlemcen,Jan 12,15023.66
+Tlemcen,Jan 13,17036.05
+Tlemcen,Jan 14,15959.03
+Touggourt,Jan 01,6872.08
+Touggourt,Jan 02,6821.84
+Touggourt,Jan 03,6659.3
+Touggourt,Jan 04,6312.87
+Touggourt,Jan 05,6460.66
+Touggourt,Jan 06,6696.33
+Touggourt,Jan 07,6985.25
+Touggourt,Jan 08,6738.88
+Touggourt,Jan 09,6515.51
+Touggourt,Jan 10,6340.28
+Touggourt,Jan 11,5755.96
+Touggourt,Jan 12,6480.3
+Touggourt,Jan 13,6285.14
+Touggourt,Jan 14,6477.64
