@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Connexion – Djezzy Dashboard</title>
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #0f0f1a;
+      color: #e8e8f0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Fond avec légère texture */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(ellipse at 30% 40%, rgba(225,49,49,0.07) 0%, transparent 60%),
+                  radial-gradient(ellipse at 70% 70%, rgba(52,152,219,0.05) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .login-card {
+      background: #1a1a2e;
+      border: 1px solid #2a2a45;
+      border-radius: 16px;
+      padding: 44px 40px;
+      width: 100%;
+      max-width: 400px;
+      position: relative;
+    }
+
+    /* Logo / En-tête */
+    .login-header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .login-badge {
+      display: inline-block;
+      background: #E13131;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      padding: 6px 16px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+    }
+
+    .login-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: #e8e8f0;
+    }
+
+    .login-title span { color: #E13131; }
+
+    .login-subtitle {
+      font-size: 12px;
+      color: #7a7a9a;
+      margin-top: 6px;
+    }
+
+    /* Formulaire */
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 12px;
+      color: #7a7a9a;
+      margin-bottom: 7px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .form-input {
+      width: 100%;
+      background: #0f0f1a;
+      border: 1px solid #2a2a45;
+      border-radius: 8px;
+      padding: 11px 14px;
+      color: #e8e8f0;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-input:focus { border-color: #E13131; }
+
+    .form-input::placeholder { color: #3a3a5a; }
+
+    /* Bouton connexion */
+    .btn-login {
+      width: 100%;
+      background: #E13131;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 13px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+      margin-top: 8px;
+      font-family: inherit;
+    }
+
+    .btn-login:hover   { background: #c42828; }
+    .btn-login:active  { transform: scale(0.98); }
+    .btn-login:disabled { background: #3a1a1a; color: #7a7a9a; cursor: not-allowed; }
+
+    /* Message d'erreur */
+    .error-msg {
+      background: rgba(225,49,49,0.12);
+      border: 1px solid rgba(225,49,49,0.3);
+      border-radius: 8px;
+      color: #ff6b6b;
+      font-size: 13px;
+      padding: 10px 14px;
+      margin-top: 14px;
+      display: none;
+    }
+
+    .error-msg.visible { display: block; }
+
+    /* Spinner dans le bouton */
+    .btn-login.loading::after {
+      content: '';
+      display: inline-block;
+      width: 14px; height: 14px;
+      border: 2px solid rgba(255,255,255,0.3);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      margin-left: 10px;
+      vertical-align: middle;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .login-footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 11px;
+      color: #3a3a5a;
+    }
+  </style>
+</head>
+<body>
+
+<div class="login-card">
+  <div class="login-header">
+    <div class="login-badge">DJEZZY</div>
+    <div class="login-title">Analytics <span>Dashboard</span></div>
+    <div class="login-subtitle">Connectez-vous pour accéder au tableau de bord</div>
+  </div>
+
+  <form id="login-form" autocomplete="off">
+    <div class="form-group">
+      <label class="form-label" for="username">Nom d'utilisateur</label>
+      <input
+        class="form-input"
+        type="text"
+        id="username"
+        name="username"
+        placeholder="Entrez votre identifiant"
+        autocomplete="username"
+        required
+      />
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="password">Mot de passe</label>
+      <input
+        class="form-input"
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Entrez votre mot de passe"
+        autocomplete="current-password"
+        required
+      />
+    </div>
+
+    <button class="btn-login" type="submit" id="btn-submit">Se connecter</button>
+
+    <div class="error-msg" id="error-msg"></div>
+  </form>
+
+  <div class="login-footer">Djezzy Algeria &mdash; Données 2026</div>
+</div>
+
+<script>
+  // Si l'utilisateur a déjà un token valide, redirige directement vers le dashboard
+  if (localStorage.getItem('djezzy_token')) {
+    window.location.replace('/home');
+  }
+
+  const form    = document.getElementById('login-form');
+  const btn     = document.getElementById('btn-submit');
+  const errMsg  = document.getElementById('error-msg');
+
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault(); // empêche le rechargement de page
+
+    const username = document.getElementById('username').value.trim();
+    const password = document.getElementById('password').value;
+
+    // Indique que la requête est en cours
+    btn.disabled = true;
+    btn.classList.add('loading');
+    btn.textContent = 'Connexion en cours';
+    errMsg.classList.remove('visible');
+
+    try {
+      // Envoie les identifiants au backend
+      const res  = await fetch('/api/auth/login', {
+        method:  'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body:    JSON.stringify({ username, password }),
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        // Affiche le message d'erreur retourné par le backend
+        throw new Error(data.error || 'Erreur de connexion');
+      }
+
+      // Sauvegarde le token et le nom d'utilisateur dans localStorage
+      localStorage.setItem('djezzy_token',    data.token);
+      localStorage.setItem('djezzy_username', data.username);
+
+      // Redirige vers le dashboard
+      window.location.replace('/home');
+
+    } catch (err) {
+      // Affiche l'erreur sous le formulaire
+      errMsg.textContent = err.message;
+      errMsg.classList.add('visible');
+      btn.disabled = false;
+      btn.classList.remove('loading');
+      btn.textContent = 'Se connecter';
+    }
+  });
+</script>
+
+</body>
+</html>

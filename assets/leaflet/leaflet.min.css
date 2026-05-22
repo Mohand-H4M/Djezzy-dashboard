@@ -218,8 +218,8 @@ svg.leaflet-zoom-animated {
 	}
 .leaflet-grab {
 	cursor: -webkit-grab;
-	cursor:    -moz-grab;
-	cursor:         grab;
+	cursor: -moz-grab;
+	cursor:grab;
 	}
 .leaflet-crosshair,
 .leaflet-crosshair .leaflet-interactive {
@@ -234,8 +234,8 @@ svg.leaflet-zoom-animated {
 .leaflet-dragging .leaflet-marker-draggable {
 	cursor: move;
 	cursor: -webkit-grabbing;
-	cursor:    -moz-grabbing;
-	cursor:         grabbing;
+	cursor: -moz-grabbing;
+	cursor: grabbing;
 	}
 
 /* marker & overlays interactivity */
@@ -514,9 +514,9 @@ svg.leaflet-image-layer.leaflet-interactive path {
 	pointer-events: auto;
 
 	-webkit-transform: rotate(45deg);
-	   -moz-transform: rotate(45deg);
-	    -ms-transform: rotate(45deg);
-	        transform: rotate(45deg);
+	-moz-transform: rotate(45deg);
+	-ms-transform: rotate(45deg);
+	transform: rotate(45deg);
 	}
 .leaflet-popup-content-wrapper,
 .leaflet-popup-tip {

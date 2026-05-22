@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Network Performance – Djeezy Dashboard</title>
+  <title>Network Performance – Djezzy Dashboard</title>
   <link rel="stylesheet" href="/shared/global.css"/>
   <link rel="stylesheet" href="/network/network.css"/>
   <script src="/assets/chartjs/chart.umd.js" defer></script>
@@ -14,7 +14,7 @@
 
 <aside class="sidebar">
   <div class="sidebar-logo">
-    <div class="badge">dzzy</div>
+    <div class="badge">DJEZZY</div>
     <p>Analytics Platform</p>
   </div>
   <nav class="sidebar-nav">
@@ -30,23 +30,23 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
       Commercial Performance
     </a>
-    <a class="nav-item" data-page="ml"         href="/ml">
+    <a class="nav-item" data-page="ml" href="/ml">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
       POS Inactivity Prediction
     </a>
   </nav>
   <div class="sidebar-footer">
-    Données : <span>Djeezy Algeria</span><br/>
+    Données : <span>Djezzy Algeria</span><br/>
     Année : <span>2026</span>
   </div>
 </aside>
 
 <main class="main">
   <div class="topbar">
-    <span class="topbar-title">Djeezy <span>Analytics</span> – Network Performance</span>
+    <span class="topbar-title">Djezzy <span>Analytics</span> – Network Performance</span>
     <div class="topbar-right">
       <div class="wilaya-selector">
-        <label for="wilaya-select">📍 Wilaya :</label>
+        <label for="wilaya-select">Wilaya :</label>
         <select id="wilaya-select"></select>
       </div>
       <span class="badge-live">Live</span>
@@ -56,7 +56,7 @@
   <div class="content">
     <div class="page-header">
       <h2>KPI <span>Performance Réseau</span></h2>
-      <p>Qualité réseau mobile Djeezy — CDR, CSSR, trafic par utilisateur</p>
+      <p>Qualité réseau mobile Djezzy — CDR, CSSR, trafic par utilisateur</p>
     </div>
 
     <!-- KPI CARDS -->
@@ -67,14 +67,14 @@
     <!-- CHARTS ROW 1 -->
     <div class="chart-grid chart-2">
       <div class="chart-card">
-        <div class="chart-card-title">📈 Trafic Moyen / Utilisateur</div>
+        <div class="chart-card-title">Trafic Moyen / Utilisateur</div>
         <div class="chart-card-subtitle">Évolution mensuelle en GB/utilisateur</div>
         <div class="chart-wrap">
           <canvas id="chart-traffic"></canvas>
         </div>
       </div>
       <div class="chart-card">
-        <div class="chart-card-title">🍩 BTS par Technologie</div>
+        <div class="chart-card-title">BTS par Technologie</div>
         <div class="chart-card-subtitle">Répartition du parc de stations</div>
         <div class="chart-wrap donut-wrap">
           <canvas id="chart-tech"></canvas>
@@ -85,14 +85,14 @@
     <!-- CHARTS ROW 2 -->
     <div class="chart-grid chart-2">
       <div class="chart-card">
-        <div class="chart-card-title">📉 Call Drop Rate (CDR)</div>
+        <div class="chart-card-title">Call Drop Rate (CDR)</div>
         <div class="chart-card-subtitle">Taux de chute d'appel mensuel en %</div>
         <div class="chart-wrap">
           <canvas id="chart-cdr"></canvas>
         </div>
       </div>
       <div class="chart-card">
-        <div class="chart-card-title">⚠️ Avg Probabilité d'Inactivité par Risque</div>
+        <div class="chart-card-title">Avg Probabilité d'Inactivité par Risque</div>
         <div class="chart-card-subtitle">Score moyen ML par niveau de risque</div>
         <div class="chart-wrap">
           <canvas id="chart-risk"></canvas>
